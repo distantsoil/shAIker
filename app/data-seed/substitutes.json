@@ -1014,12 +1014,6 @@
   "note": "Loses the chamomile; brew it with chamomile tea if you can."
  },
  {
-  "need": "elderflower cordial",
-  "use": "elderflower liqueur",
-  "quality": "good",
-  "note": "Use twice as much; adds a little alcohol."
- },
- {
   "need": "egg white",
   "use": "aquafaba",
   "quality": "good",

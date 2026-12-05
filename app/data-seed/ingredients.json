@@ -10,8 +10,8 @@
    "st. george absinthe",
    "la fée",
    "la fee",
-   "kubler",
    "kübler",
+   "kubler",
    "green fairy"
   ],
   "homemade": null
@@ -324,8 +324,8 @@
   "shelf_days": null,
   "aka": [
    "bénédictine",
-   "dom benedictine",
    "dom bénédictine",
+   "dom benedictine",
    "d.o.m. bénédictine",
    "d.o.m. benedictine",
    "b&b"
@@ -432,8 +432,8 @@
    "maker's mark",
    "makers mark",
    "wild turkey",
-   "four rosés",
    "four roses",
+   "four rosés",
    "elijah craig",
    "bulleit bourbon",
    "woodford reserve",
@@ -721,8 +721,8 @@
   "shelf_days": null,
   "aka": [
    "hennessy",
-   "remy martin",
    "rémy martin",
+   "remy martin",
    "courvoisier",
    "pierre ferrand",
    "ferrand 1840",
@@ -805,8 +805,8 @@
   "where": "bar",
   "shelf_days": null,
   "aka": [
-   "creme de cacao (dark)",
    "crème de cacao (dark)",
+   "creme de cacao (dark)",
    "crème de cacao dark",
    "dark crème de cacao",
    "dark creme de cacao",
@@ -826,8 +826,8 @@
    "crème de cacao (white)",
    "creme de cacao (white)",
    "crème de cacao white",
-   "white creme de cacao",
    "white crème de cacao",
+   "white creme de cacao",
    "creme de cacao blanc",
    "crème de cacao blanc",
    "tempus fugit creme de cacao",
@@ -845,8 +845,8 @@
    "crème de cassis",
    "cassis",
    "blackcurrant liqueur",
-   "crème de cassis de dijon",
    "creme de cassis de dijon",
+   "crème de cassis de dijon",
    "lejay cassis"
   ],
   "homemade": null
@@ -858,8 +858,8 @@
   "where": "bar",
   "shelf_days": null,
   "aka": [
-   "creme de menthe (green)",
    "crème de menthe (green)",
+   "creme de menthe (green)",
    "crème de menthe green",
    "green crème de menthe",
    "green creme de menthe"
@@ -873,15 +873,15 @@
   "where": "bar",
   "shelf_days": null,
   "aka": [
-   "crème de menthe (white)",
    "creme de menthe (white)",
+   "crème de menthe (white)",
    "crème de menthe white",
    "white creme de menthe",
    "white crème de menthe",
    "clear crème de menthe",
    "clear creme de menthe",
-   "crème de menthe blanc",
-   "creme de menthe blanc"
+   "creme de menthe blanc",
+   "crème de menthe blanc"
   ],
   "homemade": null
  },
@@ -892,8 +892,8 @@
   "where": "bar",
   "shelf_days": null,
   "aka": [
-   "crème de mure",
    "crème de mûre",
+   "crème de mure",
    "blackberry liqueur",
    "blackberry brandy"
   ],
@@ -1061,10 +1061,10 @@
    "white wine",
    "sauvignon blanc",
    "pinot grigio",
-   "aligoté",
    "aligote",
-   "albarino",
-   "albariño"
+   "aligoté",
+   "albariño",
+   "albarino"
   ],
   "homemade": null
  },
@@ -1364,8 +1364,8 @@
   "aka": [
    "grenadine syrup",
    "pomegranate syrup",
-   "rose's grenadine",
    "rosé's grenadine",
+   "rose's grenadine",
    "liber & co grenadine"
   ],
   "homemade": "grenadine"
@@ -1710,10 +1710,10 @@
   "aka": [
    "rose's lime juice",
    "rosé's lime juice",
-   "roses lime",
    "rosés lime",
-   "rosé's lime",
+   "roses lime",
    "rose's lime",
+   "rosé's lime",
    "sweetened lime juice"
   ],
   "homemade": "lime-cordial"
@@ -1922,12 +1922,12 @@
   "shelf_days": null,
   "aka": [
    "orange curaçao",
-   "curaçao",
    "curacao",
+   "curaçao",
    "dry curacao",
    "dry curaçao",
-   "pierre ferrand dry curacao",
    "pierre ferrand dry curaçao",
+   "pierre ferrand dry curacao",
    "senior curaçao",
    "senior curacao"
   ],
@@ -2088,8 +2088,8 @@
   "shelf_days": null,
   "aka": [
    "peach brandy",
-   "creme de peche",
    "crème de peche",
+   "creme de peche",
    "crème de pêche",
    "giffard peche"
   ],
@@ -2259,8 +2259,8 @@
   "aka": [
    "chambord",
    "black raspberry liqueur",
-   "crème de framboise",
-   "creme de framboise"
+   "creme de framboise",
+   "crème de framboise"
   ],
   "homemade": null
  },
@@ -2342,8 +2342,8 @@
   "shelf_days": 3,
   "aka": [
    "rosé wine",
-   "rose",
-   "rosé"
+   "rosé",
+   "rose"
   ],
   "homemade": null
  },
@@ -2655,8 +2655,8 @@
    "olmeca altos",
    "el tesoro blanco",
    "patron silver",
-   "patrón",
    "patron",
+   "patrón",
    "casamigos blanco",
    "jose cuervo",
    "cimarron",

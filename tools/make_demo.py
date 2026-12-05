@@ -29,7 +29,7 @@ S.bar_update(known)
 with S.db() as c:
     for item, ago in (('sweet vermouth', 26), ('dry vermouth', 9), ('mint', 6), ('simple syrup', 8), ('soda water', 1), ('heavy cream', 3), ('lime', 4), ('lemon', 4)):
         c.execute('update bar set opened=? where item=?', (day(ago), S.canon(item)))
-S.setting('people', 'Robin, Sam')
+S.setting('people', 'Robin, Jordan')
 S.setting('units', 'oz')
 S.setting('guests', '8')
 
@@ -58,6 +58,6 @@ with S.db() as c:
 for d in [c['id'] for c in now[:3]] + ['porch-light']:
     S.set_fav(d, True)
 for k, d in enumerate(now[:4]):
-    S.log_made(d['id'], [1, 0, 1, 1][k], ['Robin', '', 'Sam', ''][k], ['', 'A touch less syrup next time', 'House favorite', ''][k], day(2 + 5 * k))
+    S.log_made(d['id'], [1, 0, 1, 1][k], ['Robin', '', 'Jordan', ''][k], ['', 'A touch less syrup next time', 'House favorite', ''][k], day(2 + 5 * k))
 print(f"Demo bar in {out}: {len(known)} bar items, {len(S.D)} drinks ({len(now)} makeable now, {len(swap)} with a swap, {len(one)} one bottle away), party of 8 with {len(party)} drinks.")
 print(f'Run it:  SHAIKER_DATA={out} SHAIKER_PORT=8100 python3 app/server.py')
