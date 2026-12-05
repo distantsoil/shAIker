@@ -2035,7 +2035,6 @@
   ],
   "strength": "medium",
   "color": "#E4EEC0",
-  "image": "images/caipirinha.jpg",
   "sources": [
    "https://iba-world.com/iba-cocktail/caipirinha/",
    "https://en.wikipedia.org/wiki/Caipirinha"
@@ -6416,7 +6415,6 @@
   ],
   "strength": "medium",
   "color": "#E8F0C4",
-  "image": "images/gimlet.jpg",
   "sources": [
    "https://en.wikipedia.org/wiki/Gimlet_(cocktail)"
   ]
@@ -6889,6 +6887,7 @@
   ],
   "strength": "strong",
   "color": "#8A4A22",
+  "image": "images/toronto.jpg",
   "sources": [
    "https://en.wikipedia.org/wiki/Toronto_(cocktail)"
   ]
@@ -6936,6 +6935,7 @@
   ],
   "strength": "medium",
   "color": "#E4787A",
+  "image": "images/jack-rose.jpg",
   "sources": [
    "https://en.wikipedia.org/wiki/Jack_Rose_(cocktail)"
   ]
@@ -7091,6 +7091,7 @@
   ],
   "strength": "medium",
   "color": "#F0A85A",
+  "image": "images/bronx.jpg",
   "sources": [
    "https://en.wikipedia.org/wiki/Bronx_(cocktail)"
   ]
@@ -7145,6 +7146,7 @@
   ],
   "strength": "medium",
   "color": "#EFD58A",
+  "image": "images/pegu-club.jpg",
   "sources": [
    "https://en.wikipedia.org/wiki/Pegu_(cocktail)"
   ]
@@ -7240,6 +7242,7 @@
   ],
   "strength": "strong",
   "color": "#A85E2A",
+  "image": "images/godfather.jpg",
   "sources": [
    "https://en.wikipedia.org/wiki/Godfather_(cocktail)"
   ]
@@ -7298,6 +7301,7 @@
   ],
   "strength": "medium",
   "color": "#E9B46A",
+  "image": "images/amaretto-sour.jpg",
   "sources": [
    "https://en.wikipedia.org/wiki/Amaretto_sour"
   ]
@@ -7731,6 +7735,7 @@
   ],
   "strength": "medium",
   "color": "#F4A6B0",
+  "image": "images/pink-lady.jpg",
   "sources": [
    "https://en.wikipedia.org/wiki/Pink_Lady_(cocktail)"
   ]
@@ -7829,6 +7834,7 @@
   ],
   "strength": "light",
   "color": "#E8D38A",
+  "image": "images/chrysanthemum.jpg",
   "sources": [
    "https://en.wikipedia.org/wiki/Chrysanthemum_(cocktail)"
   ]
@@ -7928,6 +7934,7 @@
   ],
   "strength": "light",
   "color": "#A8582E",
+  "image": "images/adonis.jpg",
   "sources": [
    "https://en.wikipedia.org/wiki/Adonis_(cocktail)"
   ]
@@ -8177,6 +8184,7 @@
   ],
   "strength": "medium",
   "color": "#B7E35A",
+  "image": "images/apple-martini.jpg",
   "sources": [
    "https://en.wikipedia.org/wiki/Appletini"
   ]
@@ -8227,6 +8235,7 @@
   ],
   "strength": "medium",
   "color": "#F2C46A",
+  "image": "images/breakfast-martini.jpg",
   "sources": [
    "https://en.wikipedia.org/wiki/Breakfast_martini"
   ]
@@ -8327,6 +8336,7 @@
   ],
   "strength": "medium",
   "color": "#E4EAC8",
+  "image": "images/death-in-the-afternoon.jpg",
   "sources": [
    "https://en.wikipedia.org/wiki/Death_in_the_Afternoon_(cocktail)"
   ]
@@ -8424,6 +8434,7 @@
   ],
   "strength": "medium",
   "color": "#D9C2A0",
+  "image": "images/white-russian.jpg",
   "sources": [
    "https://en.wikipedia.org/wiki/White_Russian_(cocktail)"
   ]
@@ -8721,6 +8732,7 @@
   ],
   "strength": "medium",
   "color": "#5B3620",
+  "image": "images/carajillo.jpg",
   "sources": [
    "https://en.wikipedia.org/wiki/Carajillo"
   ]
@@ -8773,6 +8785,7 @@
   ],
   "strength": "medium",
   "color": "#F2C98A",
+  "image": "images/painkiller.jpg",
   "sources": [
    "https://en.wikipedia.org/wiki/Painkiller_(cocktail)",
    "https://punchdrink.com/recipes/painkiller/"
@@ -8913,6 +8926,7 @@
   ],
   "strength": "strong",
   "color": "#E9583E",
+  "image": "images/hurricane.jpg",
   "sources": [
    "https://en.wikipedia.org/wiki/Hurricane_(cocktail)"
   ]
@@ -8970,6 +8984,7 @@
   ],
   "strength": "medium",
   "color": "#F2B15A",
+  "image": "images/scorpion.jpg",
   "sources": [
    "https://en.wikipedia.org/wiki/Scorpion_bowl"
   ]
@@ -9234,6 +9249,7 @@
   ],
   "strength": "medium",
   "color": "#3AA6D9",
+  "image": "images/blue-hawaiian.jpg",
   "sources": [
    "https://en.wikipedia.org/wiki/Blue_Hawaii_(cocktail)"
   ]
@@ -9292,6 +9308,7 @@
   ],
   "strength": "medium",
   "color": "#C99A50",
+  "image": "images/queens-park-swizzle.jpg",
   "sources": [
    "https://en.wikipedia.org/wiki/Queen%27s_Park_Swizzle"
   ]
@@ -9364,6 +9381,7 @@
   ],
   "strength": "medium",
   "color": "#E19A4A",
+  "image": "images/bermuda-rum-swizzle.jpg",
   "sources": [
    "https://en.wikipedia.org/wiki/Rum_swizzle"
   ]
@@ -9584,6 +9602,7 @@
   ],
   "strength": "light",
   "color": "#EFF3E2",
+  "image": "images/ranch-water.jpg",
   "sources": [
    "https://en.wikipedia.org/wiki/Ranch_water"
   ]
@@ -9629,6 +9648,7 @@
   ],
   "strength": "light",
   "color": "#EEF2EA",
+  "image": "images/gin-and-tonic.jpg",
   "sources": [
    "https://en.wikipedia.org/wiki/Gin_and_tonic"
   ]
@@ -9710,6 +9730,7 @@
   ],
   "strength": "light",
   "color": "#F0F4EE",
+  "image": "images/vodka-tonic.jpg",
   "sources": [
    "https://en.wikipedia.org/wiki/Vodka_tonic"
   ]
@@ -9752,6 +9773,7 @@
   ],
   "strength": "light",
   "color": "#F8A93A",
+  "image": "images/screwdriver.jpg",
   "sources": [
    "https://en.wikipedia.org/wiki/Screwdriver_(cocktail)"
   ]
@@ -9794,6 +9816,7 @@
   ],
   "strength": "light",
   "color": "#F6D6B8",
+  "image": "images/greyhound.jpg",
   "sources": [
    "https://en.wikipedia.org/wiki/Greyhound_(cocktail)"
   ]
@@ -9836,6 +9859,7 @@
   ],
   "strength": "light",
   "color": "#F6D6B8",
+  "image": "images/salty-dog.jpg",
   "sources": [
    "https://en.wikipedia.org/wiki/Salty_dog_(cocktail)"
   ]
@@ -9882,6 +9906,7 @@
   ],
   "strength": "light",
   "color": "#C8243C",
+  "image": "images/cape-codder.jpg",
   "sources": [
    "https://en.wikipedia.org/wiki/Cape_Codder_(cocktail)"
   ]
@@ -10210,6 +10235,7 @@
   ],
   "strength": "light",
   "color": "#E8D7A0",
+  "image": "images/seven-and-seven.jpg",
   "sources": [
    "https://en.wikipedia.org/wiki/Seven_and_Seven"
   ]
@@ -10254,6 +10280,7 @@
   ],
   "strength": "light",
   "color": "#F8B048",
+  "image": "images/fuzzy-navel.jpg",
   "sources": [
    "https://en.wikipedia.org/wiki/Fuzzy_navel"
   ]
@@ -10301,6 +10328,7 @@
   ],
   "strength": "light",
   "color": "#3BA8E0",
+  "image": "images/blue-lagoon.jpg",
   "sources": [
    "https://en.wikipedia.org/wiki/Blue_Lagoon_(cocktail)"
   ]
@@ -10358,6 +10386,7 @@
   ],
   "strength": "light",
   "color": "#EED88A",
+  "image": "images/lynchburg-lemonade.jpg",
   "sources": [
    "https://en.wikipedia.org/wiki/Lynchburg_lemonade"
   ]
@@ -10515,6 +10544,7 @@
   ],
   "strength": "light",
   "color": "#B06A3A",
+  "image": "images/pimms-cup.jpg",
   "sources": [
    "https://en.wikipedia.org/wiki/Pimm%27s"
   ]
@@ -10572,6 +10602,7 @@
   ],
   "strength": "light",
   "color": "#E8EDC8",
+  "image": "images/hugo-spritz.jpg",
   "sources": [
    "https://en.wikipedia.org/wiki/Hugo_(cocktail)"
   ]
@@ -10680,6 +10711,7 @@
   ],
   "strength": "light",
   "color": "#C8782E",
+  "image": "images/michelada.jpg",
   "sources": [
    "https://en.wikipedia.org/wiki/Michelada"
   ]
@@ -10768,6 +10800,7 @@
   ],
   "strength": "light",
   "color": "#8A1F2E",
+  "image": "images/tinto-de-verano.jpg",
   "sources": [
    "https://en.wikipedia.org/wiki/Tinto_de_verano"
   ]
@@ -10875,6 +10908,7 @@
   ],
   "strength": "light",
   "color": "#B83A2A",
+  "image": "images/caesar.jpg",
   "sources": [
    "https://en.wikipedia.org/wiki/Caesar_(cocktail)"
   ]
@@ -10999,6 +11033,7 @@
   ],
   "strength": "medium",
   "color": "#2A1810",
+  "image": "images/baby-guinness.jpg",
   "sources": [
    "https://en.wikipedia.org/wiki/Baby_Guinness"
   ]
@@ -11038,6 +11073,7 @@
   ],
   "strength": "strong",
   "color": "#D2B36A",
+  "image": "images/pickleback.jpg",
   "sources": [
    "https://en.wikipedia.org/wiki/Pickleback"
   ]
@@ -11156,6 +11192,7 @@
   ],
   "strength": "medium",
   "color": "#D9A04A",
+  "image": "images/hot-toddy.jpg",
   "sources": [
    "https://en.wikipedia.org/wiki/Hot_toddy"
   ]
@@ -11203,6 +11240,7 @@
   ],
   "strength": "medium",
   "color": "#C88A4A",
+  "image": "images/hot-buttered-rum.jpg",
   "sources": [
    "https://en.wikipedia.org/wiki/Hot_buttered_rum",
    "https://punchdrink.com/recipes/hot-buttered-rum/"
@@ -11279,6 +11317,7 @@
   ],
   "strength": "medium",
   "color": "#7A1F2B",
+  "image": "images/mulled-wine.jpg",
   "sources": [
    "https://en.wikipedia.org/wiki/Mulled_wine"
   ]
@@ -11333,6 +11372,7 @@
   ],
   "strength": "medium",
   "color": "#E8D4AA",
+  "image": "images/tom-and-jerry.jpg",
   "sources": [
    "https://en.wikipedia.org/wiki/Tom_and_Jerry_(drink)"
   ]
@@ -11804,6 +11844,7 @@
   ],
   "strength": "medium",
   "color": "#D49A4A",
+  "image": "images/fish-house-punch.jpg",
   "sources": [
    "https://en.wikipedia.org/wiki/Fish_House_Punch"
   ]
@@ -11884,6 +11925,7 @@
   ],
   "strength": "light",
   "color": "#8E1F30",
+  "image": "images/red-sangria.jpg",
   "sources": [
    "https://en.wikipedia.org/wiki/Sangria"
   ]
@@ -12266,6 +12308,7 @@
   ],
   "strength": "none",
   "color": "#4A1E16",
+  "image": "images/roy-rogers.jpg",
   "sources": [
    "https://en.wikipedia.org/wiki/Roy_Rogers_(drink)"
   ]
@@ -12310,6 +12353,7 @@
   ],
   "strength": "none",
   "color": "#C98B3E",
+  "image": "images/arnold-palmer.jpg",
   "sources": [
    "https://en.wikipedia.org/wiki/Arnold_Palmer_(drink)"
   ]
@@ -12836,6 +12880,7 @@
   ],
   "strength": "none",
   "color": "#F6EEA0",
+  "image": "images/lemonade.jpg",
   "sources": [
    "https://en.wikipedia.org/wiki/Lemonade"
   ]
