@@ -1,0 +1,1136 @@
+[
+ {
+  "need": "cointreau",
+  "use": "triple sec",
+  "quality": "good",
+  "note": "Most triple secs are sweeter and lower proof than Cointreau; use a touch less or add a few drops of lemon."
+ },
+ {
+  "need": "triple sec",
+  "use": "cointreau",
+  "quality": "good",
+  "note": "Cointreau is drier and stronger; the drink gets a little sharper and cleaner."
+ },
+ {
+  "need": "cointreau",
+  "use": "grand marnier",
+  "quality": "ok",
+  "note": "Cognac-based and richer; adds weight and a little vanilla."
+ },
+ {
+  "need": "grand marnier",
+  "use": "cointreau",
+  "quality": "good",
+  "note": "Lighter and crisper; add a dash of cognac if you have it."
+ },
+ {
+  "need": "cointreau",
+  "use": "orange curacao",
+  "quality": "good",
+  "note": "Dry curaçao is a little richer and less sharp."
+ },
+ {
+  "need": "orange curacao",
+  "use": "cointreau",
+  "quality": "good",
+  "note": "Cointreau is crisper and less spicy; fine in tiki drinks."
+ },
+ {
+  "need": "triple sec",
+  "use": "orange curacao",
+  "quality": "good",
+  "note": "A good dry curaçao is a step up in most sours."
+ },
+ {
+  "need": "grand marnier",
+  "use": "orange curacao",
+  "quality": "good",
+  "note": "Pierre Ferrand Dry Curaçao is the closest match: brandy base and dry."
+ },
+ {
+  "need": "blue curacao",
+  "use": "triple sec",
+  "quality": "ok",
+  "note": "Same orange flavor without the blue color."
+ },
+ {
+  "need": "triple sec",
+  "use": "blue curacao",
+  "quality": "ok",
+  "note": "Works for flavor but turns the drink blue or green."
+ },
+ {
+  "need": "rye whiskey",
+  "use": "bourbon",
+  "quality": "good",
+  "note": "Bourbon is sweeter and rounder; the drink loses some spice."
+ },
+ {
+  "need": "bourbon",
+  "use": "rye whiskey",
+  "quality": "good",
+  "note": "Rye is spicier and drier; the drink gets more bite."
+ },
+ {
+  "need": "bourbon",
+  "use": "tennessee whiskey",
+  "quality": "good",
+  "note": "Very close; Tennessee whiskey is a touch sweeter and softer."
+ },
+ {
+  "need": "tennessee whiskey",
+  "use": "bourbon",
+  "quality": "good",
+  "note": "Very close; Tennessee whiskey is a touch sweeter and softer."
+ },
+ {
+  "need": "rye whiskey",
+  "use": "blended whiskey",
+  "quality": "ok",
+  "note": "Canadian or American blends are lighter and sweeter; fine in highballs."
+ },
+ {
+  "need": "scotch whisky",
+  "use": "irish whiskey",
+  "quality": "ok",
+  "note": "Lighter and without the malty depth; fine in highballs and toddies."
+ },
+ {
+  "need": "irish whiskey",
+  "use": "scotch whisky",
+  "quality": "ok",
+  "note": "Blended Scotch is maltier; works in highballs and hot drinks."
+ },
+ {
+  "need": "irish whiskey",
+  "use": "bourbon",
+  "quality": "ok",
+  "note": "Sweeter and oakier; fine for highballs, pickleback is less traditional."
+ },
+ {
+  "need": "japanese whisky",
+  "use": "scotch whisky",
+  "quality": "good",
+  "note": "A light blended Scotch makes a very similar highball."
+ },
+ {
+  "need": "islay scotch",
+  "use": "mezcal",
+  "quality": "ok",
+  "note": "Gives smoke but a different, vegetal flavor; use sparingly as a float."
+ },
+ {
+  "need": "scotch whisky",
+  "use": "islay scotch",
+  "quality": "ok",
+  "note": "All-peated makes the drink very smoky; split with a softer whisky if you can."
+ },
+ {
+  "need": "white rum",
+  "use": "gold rum",
+  "quality": "good",
+  "note": "A little more flavor and color; still clean."
+ },
+ {
+  "need": "gold rum",
+  "use": "white rum",
+  "quality": "good",
+  "note": "Slightly lighter in flavor."
+ },
+ {
+  "need": "white rum",
+  "use": "aged rum",
+  "quality": "ok",
+  "note": "Richer and darker; changes a daiquiri's character but still delicious."
+ },
+ {
+  "need": "aged rum",
+  "use": "gold rum",
+  "quality": "good",
+  "note": "Lighter but similar style."
+ },
+ {
+  "need": "aged rum",
+  "use": "dark rum",
+  "quality": "ok",
+  "note": "Darker and more molasses-heavy."
+ },
+ {
+  "need": "dark rum",
+  "use": "blackstrap rum",
+  "quality": "good",
+  "note": "Even heavier molasses; great floated or in a Dark 'n' Stormy."
+ },
+ {
+  "need": "blackstrap rum",
+  "use": "dark rum",
+  "quality": "good",
+  "note": "Lighter molasses notes but very close in highballs and tiki."
+ },
+ {
+  "need": "dark rum",
+  "use": "navy rum",
+  "quality": "good",
+  "note": "Navy rums are fuller and funkier; excellent in tiki drinks."
+ },
+ {
+  "need": "navy rum",
+  "use": "dark rum",
+  "quality": "good",
+  "note": "Navy rums are fuller and funkier; excellent in tiki drinks."
+ },
+ {
+  "need": "jamaican rum",
+  "use": "aged rum",
+  "quality": "ok",
+  "note": "Loses the funky 'hogo' that Jamaican rum is prized for."
+ },
+ {
+  "need": "aged rum",
+  "use": "jamaican rum",
+  "quality": "good",
+  "note": "Adds funk and fruit; great in most aged-rum drinks."
+ },
+ {
+  "need": "demerara rum",
+  "use": "dark rum",
+  "quality": "ok",
+  "note": "Less smoky and rich; still works in Zombies and grogs."
+ },
+ {
+  "need": "demerara rum",
+  "use": "blackstrap rum",
+  "quality": "good",
+  "note": "Similar dark, rich profile."
+ },
+ {
+  "need": "rhum agricole",
+  "use": "aged rum",
+  "quality": "ok",
+  "note": "Loses the grassy, cane-juice character."
+ },
+ {
+  "need": "rhum agricole",
+  "use": "cachaca",
+  "quality": "ok",
+  "note": "Also made from fresh cane juice; a reasonable stand-in for the grassy note."
+ },
+ {
+  "need": "cachaca",
+  "use": "rhum agricole",
+  "quality": "ok",
+  "note": "Agricole is a decent swap; a Caipirinha made with it is called a Ti' Punch cousin."
+ },
+ {
+  "need": "overproof rum",
+  "use": "jamaican rum",
+  "quality": "ok",
+  "note": "Lower proof; add a little more."
+ },
+ {
+  "need": "spiced rum",
+  "use": "aged rum",
+  "quality": "ok",
+  "note": "Add a pinch of cinnamon sugar or a dash of allspice dram for the spice."
+ },
+ {
+  "need": "blackstrap rum",
+  "use": "aged rum",
+  "quality": "ok",
+  "note": "Lighter and less bitter-molasses; the Jungle Bird gets brighter."
+ },
+ {
+  "need": "old tom gin",
+  "use": "gin",
+  "quality": "good",
+  "note": "London dry is drier; add a barspoon of simple syrup to match."
+ },
+ {
+  "need": "gin",
+  "use": "old tom gin",
+  "quality": "good",
+  "note": "Slightly sweeter and rounder."
+ },
+ {
+  "need": "gin",
+  "use": "vodka",
+  "quality": "ok",
+  "note": "Works but loses all the botanical character."
+ },
+ {
+  "need": "vodka",
+  "use": "gin",
+  "quality": "ok",
+  "note": "Adds juniper and herbs; the drink becomes something different but often better."
+ },
+ {
+  "need": "citrus vodka",
+  "use": "vodka",
+  "quality": "good",
+  "note": "Add a lemon twist or a few drops of lemon juice."
+ },
+ {
+  "need": "vanilla vodka",
+  "use": "vodka",
+  "quality": "good",
+  "note": "Add a barspoon of vanilla syrup or a drop of vanilla extract."
+ },
+ {
+  "need": "sloe gin",
+  "use": "creme de cassis",
+  "quality": "ok",
+  "note": "Sweeter and more blackcurrant than plum; use a little less."
+ },
+ {
+  "need": "tequila blanco",
+  "use": "tequila reposado",
+  "quality": "good",
+  "note": "Softer and lightly oaked; lovely in Margaritas."
+ },
+ {
+  "need": "tequila reposado",
+  "use": "tequila blanco",
+  "quality": "good",
+  "note": "Brighter and more peppery."
+ },
+ {
+  "need": "tequila reposado",
+  "use": "mezcal",
+  "quality": "ok",
+  "note": "Adds a lot of smoke; try half and half."
+ },
+ {
+  "need": "mezcal",
+  "use": "tequila blanco",
+  "quality": "ok",
+  "note": "Loses the smoke; add a dash of peated Scotch if you want some back."
+ },
+ {
+  "need": "tequila blanco",
+  "use": "mezcal",
+  "quality": "ok",
+  "note": "Smoky and earthier; many people prefer it in Palomas and Margaritas."
+ },
+ {
+  "need": "cognac",
+  "use": "brandy",
+  "quality": "good",
+  "note": "Any decent VSOP-style brandy works."
+ },
+ {
+  "need": "brandy",
+  "use": "cognac",
+  "quality": "good",
+  "note": "Cognac is a quality upgrade."
+ },
+ {
+  "need": "brandy",
+  "use": "apple brandy",
+  "quality": "ok",
+  "note": "Fruitier; good in punches and toddies."
+ },
+ {
+  "need": "apple brandy",
+  "use": "brandy",
+  "quality": "ok",
+  "note": "Loses the apple; add a splash of fresh apple cider if you like."
+ },
+ {
+  "need": "pisco",
+  "use": "grappa",
+  "quality": "ok",
+  "note": "Both unaged grape spirits; grappa is more rustic."
+ },
+ {
+  "need": "grappa",
+  "use": "pisco",
+  "quality": "ok",
+  "note": "Both unaged grape spirits; grappa is more rustic."
+ },
+ {
+  "need": "cachaca",
+  "use": "white rum",
+  "quality": "ok",
+  "note": "Cleaner and less grassy; a Caipirinha with rum is called a Caipirissima."
+ },
+ {
+  "need": "absinthe",
+  "use": "pastis",
+  "quality": "good",
+  "note": "Pernod or Ricard work for rinses and dashes; a little sweeter."
+ },
+ {
+  "need": "sweet vermouth",
+  "use": "punt e mes",
+  "quality": "good",
+  "note": "More bitter; cut it with regular sweet vermouth for balance."
+ },
+ {
+  "need": "punt e mes",
+  "use": "sweet vermouth",
+  "quality": "good",
+  "note": "Less bitter; add a dash of Angostura or a little amaro."
+ },
+ {
+  "need": "dry vermouth",
+  "use": "blanc vermouth",
+  "quality": "ok",
+  "note": "Blanc is sweeter; reduce any added sugar."
+ },
+ {
+  "need": "blanc vermouth",
+  "use": "dry vermouth",
+  "quality": "ok",
+  "note": "Drier; add a barspoon of simple syrup."
+ },
+ {
+  "need": "dry vermouth",
+  "use": "lillet blanc",
+  "quality": "ok",
+  "note": "Fruitier and sweeter; nice in a Vesper-style Martini."
+ },
+ {
+  "need": "lillet blanc",
+  "use": "blanc vermouth",
+  "quality": "good",
+  "note": "Similar weight and sweetness; Cocchi Americano is closer still if you have it."
+ },
+ {
+  "need": "lillet blanc",
+  "use": "dry vermouth",
+  "quality": "ok",
+  "note": "Drier and more herbal; add a drop of orange bitters."
+ },
+ {
+  "need": "fino sherry",
+  "use": "amontillado sherry",
+  "quality": "good",
+  "note": "Nuttier and slightly richer."
+ },
+ {
+  "need": "amontillado sherry",
+  "use": "fino sherry",
+  "quality": "good",
+  "note": "Lighter, saltier and drier."
+ },
+ {
+  "need": "palo cortado sherry",
+  "use": "amontillado sherry",
+  "quality": "good",
+  "note": "Very close; most people won't notice."
+ },
+ {
+  "need": "amontillado sherry",
+  "use": "dry vermouth",
+  "quality": "ok",
+  "note": "Loses the nutty sherry character."
+ },
+ {
+  "need": "tawny port",
+  "use": "sweet vermouth",
+  "quality": "ok",
+  "note": "Lighter and more herbal; a Porto Flip becomes a different drink."
+ },
+ {
+  "need": "champagne",
+  "use": "prosecco",
+  "quality": "good",
+  "note": "Fruitier and softer; slightly sweeter."
+ },
+ {
+  "need": "prosecco",
+  "use": "champagne",
+  "quality": "good",
+  "note": "Drier and toastier."
+ },
+ {
+  "need": "champagne",
+  "use": "soda water",
+  "quality": "ok",
+  "note": "Non-alcoholic stretch; the drink loses wine character."
+ },
+ {
+  "need": "prosecco",
+  "use": "dry white wine",
+  "quality": "ok",
+  "note": "Use with a splash of soda water to keep it bubbly."
+ },
+ {
+  "need": "dry white wine",
+  "use": "blanc vermouth",
+  "quality": "ok",
+  "note": "Sweeter and more aromatic; use a little less."
+ },
+ {
+  "need": "amaro nonino",
+  "use": "amaro montenegro",
+  "quality": "good",
+  "note": "Lighter and more floral-orange; a Paper Plane stays bright."
+ },
+ {
+  "need": "amaro montenegro",
+  "use": "amaro nonino",
+  "quality": "good",
+  "note": "Nonino is richer with more grappa character."
+ },
+ {
+  "need": "amaro nonino",
+  "use": "averna",
+  "quality": "ok",
+  "note": "Darker and more bitter-cola; the drink gets heavier."
+ },
+ {
+  "need": "averna",
+  "use": "amaro montenegro",
+  "quality": "ok",
+  "note": "Lighter and less bitter."
+ },
+ {
+  "need": "averna",
+  "use": "cynar",
+  "quality": "ok",
+  "note": "Earthier and more bitter."
+ },
+ {
+  "need": "cynar",
+  "use": "averna",
+  "quality": "ok",
+  "note": "Sweeter and less vegetal."
+ },
+ {
+  "need": "fernet branca",
+  "use": "averna",
+  "quality": "ok",
+  "note": "Much less minty and bitter."
+ },
+ {
+  "need": "amer picon",
+  "use": "amaro montenegro",
+  "quality": "ok",
+  "note": "Common modern stand-in; add a dash of orange bitters."
+ },
+ {
+  "need": "amer picon",
+  "use": "averna",
+  "quality": "ok",
+  "note": "Another workable stand-in in the Brooklyn."
+ },
+ {
+  "need": "campari",
+  "use": "aperol",
+  "quality": "ok",
+  "note": "Much lighter, sweeter and lower proof; a Negroni turns soft."
+ },
+ {
+  "need": "aperol",
+  "use": "campari",
+  "quality": "ok",
+  "note": "Far more bitter and boozier; use about two-thirds as much in a Spritz."
+ },
+ {
+  "need": "suze",
+  "use": "aperol",
+  "quality": "ok",
+  "note": "Less bitter and more orange; loses the gentian bite."
+ },
+ {
+  "need": "suze",
+  "use": "campari",
+  "quality": "ok",
+  "note": "Red and more bitter-sweet; changes a White Negroni's look and taste."
+ },
+ {
+  "need": "green chartreuse",
+  "use": "yellow chartreuse",
+  "quality": "ok",
+  "note": "Sweeter, softer, honeyed; the drink loses some punch."
+ },
+ {
+  "need": "yellow chartreuse",
+  "use": "green chartreuse",
+  "quality": "ok",
+  "note": "Stronger and more intensely herbal; use a little less."
+ },
+ {
+  "need": "benedictine",
+  "use": "drambuie",
+  "quality": "ok",
+  "note": "Honey and herbs in both; Drambuie adds Scotch notes."
+ },
+ {
+  "need": "drambuie",
+  "use": "benedictine",
+  "quality": "ok",
+  "note": "Similar honeyed herbal sweetness."
+ },
+ {
+  "need": "maraschino liqueur",
+  "use": "cherry liqueur",
+  "quality": "ok",
+  "note": "Cherry Heering is fruitier and red; maraschino is dry and funky."
+ },
+ {
+  "need": "cherry liqueur",
+  "use": "maraschino liqueur",
+  "quality": "ok",
+  "note": "Clear, drier and nuttier; the drink loses its red color."
+ },
+ {
+  "need": "creme de violette",
+  "use": "maraschino liqueur",
+  "quality": "ok",
+  "note": "Skip the violette: the Aviation without it is the original-style version, just not purple."
+ },
+ {
+  "need": "elderflower liqueur",
+  "use": "elderflower cordial",
+  "quality": "good",
+  "note": "Use about half as much; non-alcoholic and sweeter."
+ },
+ {
+  "need": "elderflower cordial",
+  "use": "elderflower liqueur",
+  "quality": "good",
+  "note": "Use about twice as much; adds a little alcohol."
+ },
+ {
+  "need": "creme de mure",
+  "use": "creme de cassis",
+  "quality": "good",
+  "note": "Blackcurrant instead of blackberry; very similar effect in a Bramble."
+ },
+ {
+  "need": "creme de cassis",
+  "use": "creme de mure",
+  "quality": "good",
+  "note": "Blackcurrant instead of blackberry; very similar effect in a Bramble."
+ },
+ {
+  "need": "creme de mure",
+  "use": "raspberry liqueur",
+  "quality": "ok",
+  "note": "Raspberry instead of blackberry; still fruity and dark."
+ },
+ {
+  "need": "raspberry liqueur",
+  "use": "creme de cassis",
+  "quality": "ok",
+  "note": "Blackcurrant instead of raspberry; darker and tarter."
+ },
+ {
+  "need": "apricot liqueur",
+  "use": "peach liqueur",
+  "quality": "ok",
+  "note": "Similar stone-fruit sweetness."
+ },
+ {
+  "need": "peach liqueur",
+  "use": "apricot liqueur",
+  "quality": "ok",
+  "note": "Similar stone-fruit sweetness."
+ },
+ {
+  "need": "peach liqueur",
+  "use": "peach schnapps",
+  "quality": "ok",
+  "note": "Schnapps is sweeter and more artificial; use less."
+ },
+ {
+  "need": "peach schnapps",
+  "use": "peach liqueur",
+  "quality": "good",
+  "note": "A quality peach liqueur tastes more natural."
+ },
+ {
+  "need": "melon liqueur",
+  "use": "peach schnapps",
+  "quality": "ok",
+  "note": "Different fruit, similar sweetness; not green."
+ },
+ {
+  "need": "sour apple schnapps",
+  "use": "apple brandy",
+  "quality": "ok",
+  "note": "Much drier and stronger; add simple syrup and lemon."
+ },
+ {
+  "need": "passion fruit liqueur",
+  "use": "passion fruit syrup",
+  "quality": "ok",
+  "note": "Non-alcoholic; drop the extra sweetness elsewhere."
+ },
+ {
+  "need": "banana liqueur",
+  "use": "banana",
+  "quality": "ok",
+  "note": "Blend in a few slices of ripe banana and a little extra syrup."
+ },
+ {
+  "need": "hazelnut liqueur",
+  "use": "amaretto",
+  "quality": "ok",
+  "note": "Almond instead of hazelnut; similar sweet nuttiness."
+ },
+ {
+  "need": "amaretto",
+  "use": "hazelnut liqueur",
+  "quality": "ok",
+  "note": "Almond instead of hazelnut; similar sweet nuttiness."
+ },
+ {
+  "need": "allspice dram",
+  "use": "angostura bitters",
+  "quality": "ok",
+  "note": "Use a few dashes for spice; much less sweet."
+ },
+ {
+  "need": "falernum",
+  "use": "orgeat",
+  "quality": "ok",
+  "note": "Nutty without the lime and clove spice; add a dash of Angostura."
+ },
+ {
+  "need": "licor 43",
+  "use": "vanilla syrup",
+  "quality": "ok",
+  "note": "Non-alcoholic; add a little orange zest to the drink."
+ },
+ {
+  "need": "limoncello",
+  "use": "triple sec",
+  "quality": "ok",
+  "note": "Orange instead of lemon; add a squeeze of lemon."
+ },
+ {
+  "need": "drambuie",
+  "use": "honey syrup",
+  "quality": "ok",
+  "note": "Gives the honey but not the herbs or alcohol; add a touch more Scotch."
+ },
+ {
+  "need": "pimm's no. 1",
+  "use": "sweet vermouth",
+  "quality": "ok",
+  "note": "Mix 1 part gin with 1 part sweet vermouth and a splash of orange liqueur as a stand-in."
+ },
+ {
+  "need": "lillet blanc",
+  "use": "suze",
+  "quality": "ok",
+  "note": "Much more bitter; use only a splash."
+ },
+ {
+  "need": "espresso",
+  "use": "cold brew concentrate",
+  "quality": "good",
+  "note": "About 1 oz concentrate per shot; less crema in an Espresso Martini."
+ },
+ {
+  "need": "espresso",
+  "use": "coffee",
+  "quality": "ok",
+  "note": "Use strong brewed coffee, cooled; the drink is thinner with no foam."
+ },
+ {
+  "need": "angostura bitters",
+  "use": "peychaud's bitters",
+  "quality": "ok",
+  "note": "Lighter, more anise and cherry; changes the color to red."
+ },
+ {
+  "need": "peychaud's bitters",
+  "use": "angostura bitters",
+  "quality": "ok",
+  "note": "Spicier and darker; a Sazerac loses its signature flavor."
+ },
+ {
+  "need": "orange bitters",
+  "use": "angostura bitters",
+  "quality": "ok",
+  "note": "Spicier and darker; use one dash where two are called for."
+ },
+ {
+  "need": "angostura bitters",
+  "use": "orange bitters",
+  "quality": "ok",
+  "note": "Brighter and less spiced."
+ },
+ {
+  "need": "lime juice",
+  "use": "lemon juice",
+  "quality": "ok",
+  "note": "Works in most sours; changes the flavor noticeably, especially in tiki drinks and Margaritas."
+ },
+ {
+  "need": "lemon juice",
+  "use": "lime juice",
+  "quality": "ok",
+  "note": "Sharper and more floral; works but the drink tastes different."
+ },
+ {
+  "need": "lime juice",
+  "use": "lime",
+  "quality": "same",
+  "note": "About 1 oz of juice per lime; squeeze fresh just before use."
+ },
+ {
+  "need": "lemon juice",
+  "use": "lemon",
+  "quality": "same",
+  "note": "About 1 to 1.25 oz of juice per lemon."
+ },
+ {
+  "need": "orange juice",
+  "use": "orange",
+  "quality": "same",
+  "note": "About 2.5 oz of juice per orange."
+ },
+ {
+  "need": "grapefruit juice",
+  "use": "grapefruit",
+  "quality": "same",
+  "note": "About 5 oz of juice per grapefruit."
+ },
+ {
+  "need": "lime juice",
+  "use": "lime cordial",
+  "quality": "ok",
+  "note": "Sweetened; drop most of the sugar from the recipe."
+ },
+ {
+  "need": "lime cordial",
+  "use": "lime juice",
+  "quality": "ok",
+  "note": "Use equal parts fresh lime juice and simple syrup."
+ },
+ {
+  "need": "grapefruit juice",
+  "use": "orange juice",
+  "quality": "ok",
+  "note": "Sweeter and less bitter."
+ },
+ {
+  "need": "pineapple chunk",
+  "use": "pineapple juice",
+  "quality": "good",
+  "note": "About 1 oz juice for 3 or 4 chunks."
+ },
+ {
+  "need": "passion fruit puree",
+  "use": "passion fruit syrup",
+  "quality": "ok",
+  "note": "Sweeter; cut back on other sugar."
+ },
+ {
+  "need": "cranberry juice",
+  "use": "pomegranate juice",
+  "quality": "ok",
+  "note": "Richer and less tart."
+ },
+ {
+  "need": "white peach puree",
+  "use": "peach syrup",
+  "quality": "ok",
+  "note": "Sweeter and thinner; use a little less."
+ },
+ {
+  "need": "tomato juice",
+  "use": "clamato juice",
+  "quality": "ok",
+  "note": "Adds clam brine; makes it a Caesar."
+ },
+ {
+  "need": "clamato juice",
+  "use": "tomato juice",
+  "quality": "ok",
+  "note": "Adds clam brine; makes it a Caesar."
+ },
+ {
+  "need": "simple syrup",
+  "use": "rich simple syrup",
+  "quality": "good",
+  "note": "Use about two-thirds as much (0.5 oz rich for 0.75 oz simple)."
+ },
+ {
+  "need": "rich simple syrup",
+  "use": "simple syrup",
+  "quality": "good",
+  "note": "Use about 1.5 times as much simple syrup."
+ },
+ {
+  "need": "simple syrup",
+  "use": "demerara syrup",
+  "quality": "good",
+  "note": "Adds caramel depth; use a little less if it's 2:1."
+ },
+ {
+  "need": "demerara syrup",
+  "use": "simple syrup",
+  "quality": "good",
+  "note": "Lighter flavor; use a bit more if the recipe means 2:1 demerara."
+ },
+ {
+  "need": "demerara syrup",
+  "use": "rich simple syrup",
+  "quality": "good",
+  "note": "Same sweetness, less molasses flavor."
+ },
+ {
+  "need": "simple syrup",
+  "use": "honey syrup",
+  "quality": "ok",
+  "note": "Adds floral honey flavor; use the same amount if 1:1."
+ },
+ {
+  "need": "honey syrup",
+  "use": "simple syrup",
+  "quality": "ok",
+  "note": "Loses the honey character but keeps balance."
+ },
+ {
+  "need": "honey syrup",
+  "use": "agave syrup",
+  "quality": "ok",
+  "note": "Similar sweetness, earthier flavor."
+ },
+ {
+  "need": "simple syrup",
+  "use": "agave syrup",
+  "quality": "good",
+  "note": "Great with tequila and mezcal; 1:1 agave matches simple syrup."
+ },
+ {
+  "need": "agave syrup",
+  "use": "agave nectar",
+  "quality": "good",
+  "note": "Straight nectar is about twice as sweet; use half as much."
+ },
+ {
+  "need": "agave nectar",
+  "use": "agave syrup",
+  "quality": "good",
+  "note": "Use twice as much diluted syrup."
+ },
+ {
+  "need": "agave syrup",
+  "use": "simple syrup",
+  "quality": "good",
+  "note": "Neutral swap; loses a little earthy note."
+ },
+ {
+  "need": "honey syrup",
+  "use": "honey",
+  "quality": "good",
+  "note": "Thin the honey with equal warm water first or it seizes on ice."
+ },
+ {
+  "need": "simple syrup",
+  "use": "maple syrup",
+  "quality": "ok",
+  "note": "Use about two-thirds as much; adds a woody flavor that suits whiskey."
+ },
+ {
+  "need": "simple syrup",
+  "use": "superfine sugar",
+  "quality": "good",
+  "note": "2 barspoons of superfine sugar roughly equals 0.75 oz simple syrup; shake well to dissolve."
+ },
+ {
+  "need": "sugar cube",
+  "use": "simple syrup",
+  "quality": "good",
+  "note": "1 sugar cube is about 1 tsp of simple syrup."
+ },
+ {
+  "need": "superfine sugar",
+  "use": "simple syrup",
+  "quality": "good",
+  "note": "Use about 0.75 oz simple syrup for 2 barspoons sugar."
+ },
+ {
+  "need": "honey ginger syrup",
+  "use": "honey syrup",
+  "quality": "ok",
+  "note": "Muddle 2 or 3 slices of fresh ginger in the shaker to add the spice."
+ },
+ {
+  "need": "ginger syrup",
+  "use": "ginger beer",
+  "quality": "ok",
+  "note": "Top with ginger beer instead; less intense and adds fizz."
+ },
+ {
+  "need": "grenadine",
+  "use": "raspberry syrup",
+  "quality": "ok",
+  "note": "Fruitier and less tart; similar color."
+ },
+ {
+  "need": "raspberry syrup",
+  "use": "grenadine",
+  "quality": "ok",
+  "note": "Pomegranate instead of raspberry; works in a pinch for color."
+ },
+ {
+  "need": "orgeat",
+  "use": "almond extract",
+  "quality": "ok",
+  "note": "1 drop almond extract plus simple syrup in place of the orgeat."
+ },
+ {
+  "need": "falernum",
+  "use": "simple syrup",
+  "quality": "ok",
+  "note": "Add a pinch of lime zest and a dash of Angostura for some spice."
+ },
+ {
+  "need": "passion fruit syrup",
+  "use": "passion fruit puree",
+  "quality": "ok",
+  "note": "Tarter; add a little simple syrup."
+ },
+ {
+  "need": "vanilla syrup",
+  "use": "simple syrup",
+  "quality": "ok",
+  "note": "Add a drop of vanilla extract."
+ },
+ {
+  "need": "cinnamon syrup",
+  "use": "simple syrup",
+  "quality": "ok",
+  "note": "Add a pinch of ground cinnamon or steep a stick in the syrup."
+ },
+ {
+  "need": "donn's mix",
+  "use": "grapefruit juice",
+  "quality": "ok",
+  "note": "Use 2 parts grapefruit to 1 part cinnamon syrup, or grapefruit plus a pinch of cinnamon and sugar."
+ },
+ {
+  "need": "chamomile syrup",
+  "use": "honey syrup",
+  "quality": "ok",
+  "note": "Loses the chamomile; brew it with chamomile tea if you can."
+ },
+ {
+  "need": "elderflower cordial",
+  "use": "elderflower liqueur",
+  "quality": "good",
+  "note": "Use twice as much; adds a little alcohol."
+ },
+ {
+  "need": "egg white",
+  "use": "aquafaba",
+  "quality": "good",
+  "note": "Use the same amount (about 0.75 oz); foams nearly as well and is vegan."
+ },
+ {
+  "need": "aquafaba",
+  "use": "egg white",
+  "quality": "good",
+  "note": "Real egg white gives a slightly denser foam."
+ },
+ {
+  "need": "egg white",
+  "use": "whole egg",
+  "quality": "ok",
+  "note": "Makes it a flip: richer and creamier."
+ },
+ {
+  "need": "heavy cream",
+  "use": "whole milk",
+  "quality": "ok",
+  "note": "Thinner; the drink loses body."
+ },
+ {
+  "need": "whole milk",
+  "use": "heavy cream",
+  "quality": "ok",
+  "note": "Much richer; use a bit less."
+ },
+ {
+  "need": "cream of coconut",
+  "use": "coconut cream",
+  "quality": "ok",
+  "note": "Unsweetened coconut cream needs simple syrup added; about 1 oz syrup per 1.5 oz."
+ },
+ {
+  "need": "vanilla ice cream",
+  "use": "heavy cream",
+  "quality": "ok",
+  "note": "Blend with extra ice and a little vanilla syrup."
+ },
+ {
+  "need": "ginger beer",
+  "use": "ginger ale",
+  "quality": "ok",
+  "note": "Milder and sweeter; add a squeeze of lime or a little ginger syrup for bite."
+ },
+ {
+  "need": "ginger ale",
+  "use": "ginger beer",
+  "quality": "ok",
+  "note": "Spicier and less sweet."
+ },
+ {
+  "need": "soda water",
+  "use": "sparkling mineral water",
+  "quality": "same",
+  "note": "Topo Chico and similar are fizzier and slightly mineral; great in Ranch Water."
+ },
+ {
+  "need": "sparkling mineral water",
+  "use": "soda water",
+  "quality": "same",
+  "note": "Topo Chico and similar are fizzier and slightly mineral; great in Ranch Water."
+ },
+ {
+  "need": "tonic water",
+  "use": "soda water",
+  "quality": "ok",
+  "note": "No bitterness or sweetness; add a squeeze of lime and a little syrup."
+ },
+ {
+  "need": "grapefruit soda",
+  "use": "grapefruit juice",
+  "quality": "ok",
+  "note": "Use 2 oz fresh grapefruit juice, 0.5 oz simple syrup and top with soda water."
+ },
+ {
+  "need": "lemon-lime soda",
+  "use": "lemonade",
+  "quality": "ok",
+  "note": "Flat and tarter; add a splash of soda water."
+ },
+ {
+  "need": "lemonade",
+  "use": "lemon-lime soda",
+  "quality": "ok",
+  "note": "Sweeter and fizzy."
+ },
+ {
+  "need": "lager",
+  "use": "mexican lager",
+  "quality": "same",
+  "note": "Any light lager works."
+ },
+ {
+  "need": "mexican lager",
+  "use": "lager",
+  "quality": "same",
+  "note": "Any light lager works."
+ },
+ {
+  "need": "apple cider",
+  "use": "sparkling apple juice",
+  "quality": "ok",
+  "note": "Sweeter and fizzy; heat only still cider."
+ },
+ {
+  "need": "iced tea",
+  "use": "hibiscus tea",
+  "quality": "ok",
+  "note": "Tart and floral instead of tannic."
+ }
+]

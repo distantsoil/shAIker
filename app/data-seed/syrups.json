@@ -1,0 +1,702 @@
+[
+ {
+  "id": "simple-syrup",
+  "name": "Simple syrup",
+  "makes": "about 1.5 cups",
+  "keeps_days": 30,
+  "ingredients": [
+   {
+    "item": "sugar",
+    "amount": 1,
+    "unit": "cup"
+   },
+   {
+    "item": "water",
+    "amount": 1,
+    "unit": "cup"
+   }
+  ],
+  "steps": [
+   "Warm the water and stir in the sugar until fully dissolved; no need to boil.",
+   "Cool, bottle and refrigerate."
+  ],
+  "note": "1:1 by volume. Add a tablespoon of vodka to stretch shelf life."
+ },
+ {
+  "id": "rich-simple-syrup",
+  "name": "Rich simple syrup",
+  "makes": "about 1.5 cups",
+  "keeps_days": 60,
+  "ingredients": [
+   {
+    "item": "sugar",
+    "amount": 2,
+    "unit": "cup"
+   },
+   {
+    "item": "water",
+    "amount": 1,
+    "unit": "cup"
+   }
+  ],
+  "steps": [
+   "Heat the water and stir in the sugar until clear.",
+   "Cool, bottle and refrigerate."
+  ],
+  "note": "2:1. Use about two-thirds as much as simple syrup in a recipe."
+ },
+ {
+  "id": "demerara-syrup",
+  "name": "Demerara syrup",
+  "makes": "about 1.5 cups",
+  "keeps_days": 60,
+  "ingredients": [
+   {
+    "item": "demerara sugar",
+    "amount": 2,
+    "unit": "cup"
+   },
+   {
+    "item": "water",
+    "amount": 1,
+    "unit": "cup"
+   }
+  ],
+  "steps": [
+   "Heat the water and stir in the demerara sugar until dissolved.",
+   "Cool, bottle and refrigerate."
+  ],
+  "note": "2:1 rich style, as most tiki specs intend. Turbinado sugar works too."
+ },
+ {
+  "id": "honey-syrup",
+  "name": "Honey syrup",
+  "makes": "about 1 cup",
+  "keeps_days": 30,
+  "ingredients": [
+   {
+    "item": "honey",
+    "amount": 0.5,
+    "unit": "cup"
+   },
+   {
+    "item": "water",
+    "amount": 0.5,
+    "unit": "cup"
+   }
+  ],
+  "steps": [
+   "Stir honey into warm water until fully blended.",
+   "Cool and refrigerate."
+  ],
+  "note": "1:1 is the common bar standard; some bars use 3:1 honey to water for a richer syrup."
+ },
+ {
+  "id": "honey-ginger-syrup",
+  "name": "Honey-ginger syrup",
+  "makes": "about 1 cup",
+  "keeps_days": 14,
+  "ingredients": [
+   {
+    "item": "honey",
+    "amount": 0.5,
+    "unit": "cup"
+   },
+   {
+    "item": "water",
+    "amount": 0.5,
+    "unit": "cup"
+   },
+   {
+    "item": "ginger",
+    "amount": 4,
+    "unit": "oz"
+   }
+  ],
+  "steps": [
+   "Peel and slice the ginger, then simmer it in the water for 5 minutes.",
+   "Blend or press to extract the juice, strain, and stir in the honey while warm.",
+   "Cool and refrigerate."
+  ],
+  "note": "For the Penicillin. A quick version: 1 part fresh ginger juice, 1 part honey, 1 part hot water."
+ },
+ {
+  "id": "ginger-syrup",
+  "name": "Ginger syrup",
+  "makes": "about 1.5 cups",
+  "keeps_days": 14,
+  "ingredients": [
+   {
+    "item": "ginger",
+    "amount": 4,
+    "unit": "oz"
+   },
+   {
+    "item": "sugar",
+    "amount": 1,
+    "unit": "cup"
+   },
+   {
+    "item": "water",
+    "amount": 1,
+    "unit": "cup"
+   }
+  ],
+  "steps": [
+   "Thinly slice the ginger (no need to peel) and simmer in the water for 20 minutes.",
+   "Strain, stir in the sugar until dissolved, and cool."
+  ],
+  "note": "Blend raw ginger and strain for a much spicier, fresher syrup."
+ },
+ {
+  "id": "agave-syrup",
+  "name": "Agave syrup (diluted)",
+  "makes": "about 1 cup",
+  "keeps_days": 60,
+  "ingredients": [
+   {
+    "item": "agave nectar",
+    "amount": 0.5,
+    "unit": "cup"
+   },
+   {
+    "item": "water",
+    "amount": 0.5,
+    "unit": "cup"
+   }
+  ],
+  "steps": [
+   "Stir agave nectar into an equal amount of warm water.",
+   "Cool and refrigerate."
+  ],
+  "note": "Straight agave nectar is about twice as sweet; use half as much if not diluting."
+ },
+ {
+  "id": "grenadine",
+  "name": "Grenadine (homemade)",
+  "makes": "about 2 cups",
+  "keeps_days": 30,
+  "ingredients": [
+   {
+    "item": "pomegranate juice",
+    "amount": 1,
+    "unit": "cup"
+   },
+   {
+    "item": "sugar",
+    "amount": 1,
+    "unit": "cup"
+   },
+   {
+    "item": "orange flower water",
+    "amount": 0.5,
+    "unit": "tsp"
+   }
+  ],
+  "steps": [
+   "Warm the pomegranate juice and stir in the sugar until dissolved; do not boil.",
+   "Cool, add the orange flower water and refrigerate."
+  ],
+  "note": "Real pomegranate grenadine is tart and deep red; most store brands are just red corn syrup."
+ },
+ {
+  "id": "orgeat",
+  "name": "Orgeat (simplified)",
+  "makes": "about 1.5 cups",
+  "keeps_days": 21,
+  "ingredients": [
+   {
+    "item": "almond milk",
+    "amount": 1,
+    "unit": "cup"
+   },
+   {
+    "item": "sugar",
+    "amount": 1,
+    "unit": "cup"
+   },
+   {
+    "item": "orange flower water",
+    "amount": 0.5,
+    "unit": "tsp"
+   },
+   {
+    "item": "almond extract",
+    "amount": 0.25,
+    "unit": "tsp"
+   }
+  ],
+  "steps": [
+   "Warm unsweetened almond milk and dissolve the sugar in it without boiling.",
+   "Cool, then add the orange flower water and almond extract.",
+   "Shake before use and refrigerate."
+  ],
+  "note": "A shortcut to the traditional blanched-almond method; an ounce of vodka helps it keep."
+ },
+ {
+  "id": "falernum",
+  "name": "Falernum (syrup)",
+  "makes": "about 1.5 cups",
+  "keeps_days": 30,
+  "ingredients": [
+   {
+    "item": "lime",
+    "amount": 3,
+    "unit": "piece"
+   },
+   {
+    "item": "ginger",
+    "amount": 1,
+    "unit": "oz"
+   },
+   {
+    "item": "clove",
+    "amount": 20,
+    "unit": "piece"
+   },
+   {
+    "item": "almond extract",
+    "amount": 0.25,
+    "unit": "tsp"
+   },
+   {
+    "item": "rich simple syrup",
+    "amount": 1,
+    "unit": "cup"
+   }
+  ],
+  "steps": [
+   "Zest the limes (no pith) and lightly toast the cloves.",
+   "Simmer zest, cloves and sliced ginger in the rich syrup for 5 minutes, then steep 1 hour.",
+   "Strain, add the almond extract and refrigerate."
+  ],
+  "note": "Non-alcoholic version. For a liqueur-style falernum, steep the zest, ginger and cloves in overproof rum for a day before mixing with syrup."
+ },
+ {
+  "id": "cinnamon-syrup",
+  "name": "Cinnamon syrup",
+  "makes": "about 1.5 cups",
+  "keeps_days": 30,
+  "ingredients": [
+   {
+    "item": "cinnamon stick",
+    "amount": 3,
+    "unit": "piece"
+   },
+   {
+    "item": "sugar",
+    "amount": 1,
+    "unit": "cup"
+   },
+   {
+    "item": "water",
+    "amount": 1,
+    "unit": "cup"
+   }
+  ],
+  "steps": [
+   "Crush the cinnamon sticks and simmer in the water for 5 minutes.",
+   "Add sugar, stir to dissolve, then steep off the heat for an hour or overnight.",
+   "Strain and refrigerate."
+  ]
+ },
+ {
+  "id": "donns-mix",
+  "name": "Donn's Mix",
+  "makes": "about 1 cup",
+  "keeps_days": 5,
+  "ingredients": [
+   {
+    "item": "grapefruit juice",
+    "amount": 2,
+    "unit": "oz"
+   },
+   {
+    "item": "cinnamon syrup",
+    "amount": 1,
+    "unit": "oz"
+   }
+  ],
+  "steps": [
+   "Stir two parts fresh grapefruit juice with one part cinnamon syrup.",
+   "Refrigerate; use within a few days."
+  ],
+  "note": "Donn Beach's secret 'Spices #4', used in the Zombie."
+ },
+ {
+  "id": "raspberry-syrup",
+  "name": "Raspberry syrup",
+  "makes": "about 1.5 cups",
+  "keeps_days": 14,
+  "ingredients": [
+   {
+    "item": "raspberry",
+    "amount": 1,
+    "unit": "cup"
+   },
+   {
+    "item": "sugar",
+    "amount": 1,
+    "unit": "cup"
+   },
+   {
+    "item": "water",
+    "amount": 1,
+    "unit": "cup"
+   }
+  ],
+  "steps": [
+   "Simmer the raspberries, sugar and water for 5 minutes, crushing the fruit.",
+   "Strain through a fine sieve without pressing too hard.",
+   "Cool and refrigerate."
+  ],
+  "note": "Frozen raspberries work just as well."
+ },
+ {
+  "id": "passion-fruit-syrup",
+  "name": "Passion fruit syrup",
+  "makes": "about 1.5 cups",
+  "keeps_days": 14,
+  "ingredients": [
+   {
+    "item": "passion fruit puree",
+    "amount": 0.5,
+    "unit": "cup"
+   },
+   {
+    "item": "sugar",
+    "amount": 1,
+    "unit": "cup"
+   },
+   {
+    "item": "water",
+    "amount": 0.5,
+    "unit": "cup"
+   }
+  ],
+  "steps": [
+   "Dissolve the sugar in warm water.",
+   "Cool slightly and stir in the passion fruit purée.",
+   "Refrigerate."
+  ],
+  "note": "Frozen purée (Goya, Boiron) is the easiest starting point."
+ },
+ {
+  "id": "strawberry-syrup",
+  "name": "Strawberry syrup",
+  "makes": "about 1.5 cups",
+  "keeps_days": 14,
+  "ingredients": [
+   {
+    "item": "strawberry",
+    "amount": 1,
+    "unit": "cup"
+   },
+   {
+    "item": "sugar",
+    "amount": 1,
+    "unit": "cup"
+   },
+   {
+    "item": "water",
+    "amount": 1,
+    "unit": "cup"
+   }
+  ],
+  "steps": [
+   "Simmer hulled, chopped strawberries with the sugar and water for 10 minutes.",
+   "Strain and cool."
+  ]
+ },
+ {
+  "id": "peach-syrup",
+  "name": "Peach syrup",
+  "makes": "about 1.5 cups",
+  "keeps_days": 14,
+  "ingredients": [
+   {
+    "item": "peach",
+    "amount": 2,
+    "unit": "piece"
+   },
+   {
+    "item": "sugar",
+    "amount": 1,
+    "unit": "cup"
+   },
+   {
+    "item": "water",
+    "amount": 1,
+    "unit": "cup"
+   }
+  ],
+  "steps": [
+   "Simmer sliced ripe peaches with the sugar and water for 10 minutes, crushing the fruit.",
+   "Strain and cool."
+  ],
+  "note": "Peach nectar is a fine shortcut in mocktails."
+ },
+ {
+  "id": "vanilla-syrup",
+  "name": "Vanilla syrup",
+  "makes": "about 1.5 cups",
+  "keeps_days": 30,
+  "ingredients": [
+   {
+    "item": "sugar",
+    "amount": 1,
+    "unit": "cup"
+   },
+   {
+    "item": "water",
+    "amount": 1,
+    "unit": "cup"
+   },
+   {
+    "item": "vanilla extract",
+    "amount": 1,
+    "unit": "tsp"
+   }
+  ],
+  "steps": [
+   "Make simple syrup and let it cool.",
+   "Stir in vanilla extract, or steep a split vanilla bean in the warm syrup overnight."
+  ]
+ },
+ {
+  "id": "chamomile-syrup",
+  "name": "Chamomile syrup",
+  "makes": "about 1.5 cups",
+  "keeps_days": 14,
+  "ingredients": [
+   {
+    "item": "chamomile tea",
+    "amount": 4,
+    "unit": "tbsp"
+   },
+   {
+    "item": "sugar",
+    "amount": 1,
+    "unit": "cup"
+   },
+   {
+    "item": "water",
+    "amount": 1,
+    "unit": "cup"
+   }
+  ],
+  "steps": [
+   "Steep the chamomile in just-boiled water for 10 minutes.",
+   "Strain, stir in the sugar until dissolved and cool."
+  ],
+  "note": "Stands in for the chamomile cordial in IBA's Ve.n.to."
+ },
+ {
+  "id": "oleo-saccharum",
+  "name": "Oleo saccharum",
+  "makes": "about 0.5 cup",
+  "keeps_days": 14,
+  "ingredients": [
+   {
+    "item": "lemon",
+    "amount": 6,
+    "unit": "piece"
+   },
+   {
+    "item": "sugar",
+    "amount": 0.5,
+    "unit": "cup"
+   }
+  ],
+  "steps": [
+   "Peel the lemons with a vegetable peeler, avoiding the white pith.",
+   "Toss the peels with the sugar, press them, and leave covered for 4 hours or overnight.",
+   "Stir until the sugar dissolves into the oils, then strain out the peels."
+  ],
+  "note": "The flavor base of classic punches; dissolve with a little lemon juice or tea if crystals remain."
+ },
+ {
+  "id": "lime-cordial",
+  "name": "Lime cordial",
+  "makes": "about 1.5 cups",
+  "keeps_days": 30,
+  "ingredients": [
+   {
+    "item": "lime",
+    "amount": 6,
+    "unit": "piece"
+   },
+   {
+    "item": "sugar",
+    "amount": 1,
+    "unit": "cup"
+   },
+   {
+    "item": "water",
+    "amount": 0.5,
+    "unit": "cup"
+   },
+   {
+    "item": "citric acid",
+    "amount": 1,
+    "unit": "tsp"
+   }
+  ],
+  "steps": [
+   "Zest the limes and juice them.",
+   "Warm the water with the sugar and zest until dissolved, then steep 30 minutes.",
+   "Strain, stir in the lime juice and citric acid, and refrigerate."
+  ],
+  "note": "A fresher homemade stand-in for Rose's lime juice in a classic Gimlet."
+ },
+ {
+  "id": "hot-buttered-rum-batter",
+  "name": "Hot buttered rum batter",
+  "makes": "about 12 servings",
+  "keeps_days": 30,
+  "ingredients": [
+   {
+    "item": "butter",
+    "amount": 0.5,
+    "unit": "cup"
+   },
+   {
+    "item": "brown sugar",
+    "amount": 1,
+    "unit": "cup"
+   },
+   {
+    "item": "cinnamon",
+    "amount": 1,
+    "unit": "tsp"
+   },
+   {
+    "item": "nutmeg",
+    "amount": 0.5,
+    "unit": "tsp"
+   },
+   {
+    "item": "clove",
+    "amount": 0.25,
+    "unit": "tsp"
+   },
+   {
+    "item": "salt",
+    "amount": 0.25,
+    "unit": "tsp"
+   }
+  ],
+  "steps": [
+   "Beat the softened butter with the sugar until fluffy.",
+   "Mix in the ground spices and salt.",
+   "Store covered in the fridge, or freeze in portions."
+  ],
+  "note": "Some recipes beat in a little vanilla ice cream for a lighter batter."
+ },
+ {
+  "id": "tom-and-jerry-batter",
+  "name": "Tom and Jerry batter",
+  "makes": "about 8 servings",
+  "keeps_days": 2,
+  "ingredients": [
+   {
+    "item": "whole egg",
+    "amount": 3,
+    "unit": "piece"
+   },
+   {
+    "item": "sugar",
+    "amount": 0.5,
+    "unit": "cup"
+   },
+   {
+    "item": "cinnamon",
+    "amount": 0.5,
+    "unit": "tsp"
+   },
+   {
+    "item": "nutmeg",
+    "amount": 0.25,
+    "unit": "tsp"
+   },
+   {
+    "item": "vanilla extract",
+    "amount": 0.5,
+    "unit": "tsp"
+   }
+  ],
+  "steps": [
+   "Separate the eggs. Beat the yolks with the sugar, spices and vanilla until pale.",
+   "Whip the whites to stiff peaks and fold into the yolk mixture.",
+   "Keep chilled and use within a day or two."
+  ]
+ },
+ {
+  "id": "hibiscus-tea",
+  "name": "Hibiscus tea concentrate (agua de jamaica)",
+  "makes": "about 4 cups",
+  "keeps_days": 5,
+  "ingredients": [
+   {
+    "item": "dried hibiscus",
+    "amount": 0.5,
+    "unit": "cup"
+   },
+   {
+    "item": "water",
+    "amount": 4,
+    "unit": "cup"
+   }
+  ],
+  "steps": [
+   "Bring the water to a boil, add the hibiscus and turn off the heat.",
+   "Steep 20 minutes, strain and chill."
+  ],
+  "note": "Sweeten to taste per glass; it's tart like cranberry."
+ },
+ {
+  "id": "cold-brew-concentrate",
+  "name": "Cold brew concentrate (espresso stand-in)",
+  "makes": "about 2 cups",
+  "keeps_days": 10,
+  "ingredients": [
+   {
+    "item": "coffee beans",
+    "amount": 1,
+    "unit": "cup"
+   },
+   {
+    "item": "water",
+    "amount": 3,
+    "unit": "cup"
+   }
+  ],
+  "steps": [
+   "Coarsely grind the coffee and stir it into cold water.",
+   "Steep 16 to 20 hours in the fridge, then strain through a paper filter."
+  ],
+  "note": "When you don't have an espresso machine, use 1 oz cold brew concentrate in place of a shot of espresso. It gives less crema in an Espresso Martini."
+ },
+ {
+  "id": "white-peach-puree",
+  "name": "White peach purée",
+  "makes": "about 1 cup",
+  "keeps_days": 2,
+  "ingredients": [
+   {
+    "item": "peach",
+    "amount": 2,
+    "unit": "piece"
+   },
+   {
+    "item": "lemon juice",
+    "amount": 1,
+    "unit": "tsp"
+   }
+  ],
+  "steps": [
+   "Peel and pit ripe white peaches and blend until smooth with the lemon juice.",
+   "Strain if you want it silky; use the same day or freeze."
+  ]
+ }
+]

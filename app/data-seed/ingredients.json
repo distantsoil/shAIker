@@ -1,0 +1,2908 @@
+{
+ "absinthe": {
+  "name": "Absinthe",
+  "type": "spirit",
+  "category": "anise",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "pernod absinthe",
+   "st. george absinthe",
+   "la fée",
+   "la fee",
+   "kubler",
+   "kübler",
+   "green fairy"
+  ],
+  "homemade": null
+ },
+ "agave nectar": {
+  "name": "Agave nectar",
+  "type": "sweetener",
+  "category": "sweetener",
+  "where": "pantry",
+  "shelf_days": null,
+  "aka": [
+   "agave",
+   "agave sirup",
+   "raw agave nectar"
+  ],
+  "homemade": null
+ },
+ "agave syrup": {
+  "name": "Agave syrup (1:1)",
+  "type": "syrup",
+  "category": "syrup",
+  "where": "fridge",
+  "shelf_days": 60,
+  "aka": [
+   "agave syrup (1:1)",
+   "agave mix",
+   "diluted agave"
+  ],
+  "homemade": "agave-syrup"
+ },
+ "aged rum": {
+  "name": "Aged rum",
+  "type": "spirit",
+  "category": "rum",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "anejo rum",
+   "añejo rum",
+   "dark aged rum",
+   "appleton estate",
+   "appleton signature",
+   "mount gay eclipse",
+   "plantation 5",
+   "el dorado 5",
+   "havana club 7",
+   "diplomatico"
+  ],
+  "homemade": null
+ },
+ "allspice dram": {
+  "name": "Allspice dram",
+  "type": "liqueur",
+  "category": "spice liqueur",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "pimento dram",
+   "st. elizabeth allspice dram",
+   "st elizabeth allspice dram"
+  ],
+  "homemade": null
+ },
+ "almond extract": {
+  "name": "Almond extract",
+  "type": "other",
+  "category": "extract",
+  "where": "pantry",
+  "shelf_days": null,
+  "aka": [],
+  "homemade": null
+ },
+ "almond milk": {
+  "name": "Almond milk",
+  "type": "dairy",
+  "category": "plant milk",
+  "where": "fridge",
+  "shelf_days": 7,
+  "aka": [
+   "unsweetened almond milk"
+  ],
+  "homemade": null
+ },
+ "amaretto": {
+  "name": "Amaretto",
+  "type": "liqueur",
+  "category": "nut liqueur",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "disaronno",
+   "di saronno",
+   "amaretto di saronno",
+   "lazzaroni amaretto",
+   "luxardo amaretto"
+  ],
+  "homemade": null
+ },
+ "amaro montenegro": {
+  "name": "Amaro Montenegro",
+  "type": "liqueur",
+  "category": "amaro",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "montenegro"
+  ],
+  "homemade": null
+ },
+ "amaro nonino": {
+  "name": "Amaro Nonino",
+  "type": "liqueur",
+  "category": "amaro",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "nonino",
+   "nonino quintessentia"
+  ],
+  "homemade": null
+ },
+ "amer picon": {
+  "name": "Amer Picon",
+  "type": "liqueur",
+  "category": "amaro",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "picon",
+   "amer"
+  ],
+  "homemade": null
+ },
+ "amontillado sherry": {
+  "name": "Amontillado sherry",
+  "type": "fortified-wine",
+  "category": "sherry",
+  "where": "fridge",
+  "shelf_days": 30,
+  "aka": [
+   "amontillado",
+   "lustau amontillado"
+  ],
+  "homemade": null
+ },
+ "angostura bitters": {
+  "name": "Angostura bitters",
+  "type": "bitters",
+  "category": "aromatic bitters",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "angostura",
+   "ango",
+   "aromatic bitters",
+   "angostura aromatic bitters",
+   "bitters"
+  ],
+  "homemade": null
+ },
+ "aperol": {
+  "name": "Aperol",
+  "type": "liqueur",
+  "category": "aperitivo bitter",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "aperol aperitivo"
+  ],
+  "homemade": null
+ },
+ "apple": {
+  "name": "Apple",
+  "type": "fruit",
+  "category": "fruit",
+  "where": "pantry",
+  "shelf_days": 21,
+  "aka": [
+   "apples",
+   "green apple",
+   "granny smith"
+  ],
+  "homemade": null
+ },
+ "apple brandy": {
+  "name": "Apple brandy",
+  "type": "spirit",
+  "category": "brandy",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "applejack",
+   "calvados",
+   "laird's",
+   "lairds",
+   "laird's applejack",
+   "laird's bonded"
+  ],
+  "homemade": null
+ },
+ "apple cider": {
+  "name": "Apple cider",
+  "type": "juice",
+  "category": "juice",
+  "where": "fridge",
+  "shelf_days": 7,
+  "aka": [
+   "fresh apple cider",
+   "cloudy apple juice",
+   "unfiltered apple juice"
+  ],
+  "homemade": null
+ },
+ "apple cider vinegar": {
+  "name": "Apple cider vinegar",
+  "type": "other",
+  "category": "vinegar",
+  "where": "pantry",
+  "shelf_days": null,
+  "aka": [
+   "cider vinegar",
+   "acv",
+   "bragg's"
+  ],
+  "homemade": null
+ },
+ "apricot liqueur": {
+  "name": "Apricot liqueur",
+  "type": "liqueur",
+  "category": "fruit liqueur",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "apricot brandy",
+   "apricot brandy liqueur",
+   "rothman & winter orchard apricot",
+   "giffard abricot",
+   "marie brizard apry"
+  ],
+  "homemade": null
+ },
+ "aquafaba": {
+  "name": "Aquafaba",
+  "type": "other",
+  "category": "egg substitute",
+  "where": "fridge",
+  "shelf_days": 5,
+  "aka": [
+   "chickpea water",
+   "chickpea brine"
+  ],
+  "homemade": null
+ },
+ "averna": {
+  "name": "Averna",
+  "type": "liqueur",
+  "category": "amaro",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "amaro averna"
+  ],
+  "homemade": null
+ },
+ "banana": {
+  "name": "Banana",
+  "type": "fruit",
+  "category": "fruit",
+  "where": "pantry",
+  "shelf_days": 4,
+  "aka": [
+   "bananas",
+   "ripe banana"
+  ],
+  "homemade": null
+ },
+ "banana liqueur": {
+  "name": "Banana liqueur",
+  "type": "liqueur",
+  "category": "fruit liqueur",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "crème de banane",
+   "creme de banane",
+   "giffard banane du bresil",
+   "tempus fugit banane"
+  ],
+  "homemade": null
+ },
+ "basil": {
+  "name": "Basil",
+  "type": "herb",
+  "category": "herb",
+  "where": "fridge",
+  "shelf_days": 4,
+  "aka": [
+   "fresh basil",
+   "italian basil",
+   "basil leaves",
+   "genovese basil"
+  ],
+  "homemade": null
+ },
+ "benedictine": {
+  "name": "Bénédictine",
+  "type": "liqueur",
+  "category": "herbal liqueur",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "bénédictine",
+   "dom benedictine",
+   "dom bénédictine",
+   "d.o.m. bénédictine",
+   "d.o.m. benedictine",
+   "b&b"
+  ],
+  "homemade": null
+ },
+ "black pepper": {
+  "name": "Black pepper",
+  "type": "spice",
+  "category": "seasoning",
+  "where": "pantry",
+  "shelf_days": null,
+  "aka": [
+   "pepper",
+   "ground black pepper"
+  ],
+  "homemade": null
+ },
+ "blackberry": {
+  "name": "Blackberries",
+  "type": "fruit",
+  "category": "berries",
+  "where": "fridge",
+  "shelf_days": 3,
+  "aka": [
+   "blackberries"
+  ],
+  "homemade": null
+ },
+ "blackstrap rum": {
+  "name": "Blackstrap rum",
+  "type": "spirit",
+  "category": "rum",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "cruzan black strap",
+   "black strap rum",
+   "hamilton black"
+  ],
+  "homemade": null
+ },
+ "blanc vermouth": {
+  "name": "Blanc vermouth",
+  "type": "fortified-wine",
+  "category": "vermouth",
+  "where": "fridge",
+  "shelf_days": 30,
+  "aka": [
+   "bianco vermouth",
+   "dolin blanc",
+   "martini bianco",
+   "cinzano bianco",
+   "white vermouth"
+  ],
+  "homemade": null
+ },
+ "blended whiskey": {
+  "name": "American blended whiskey",
+  "type": "spirit",
+  "category": "whiskey",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "american blended whiskey",
+   "american blended whisky",
+   "blended whisky",
+   "seagram's 7",
+   "seagrams 7",
+   "seagram's 7 crown",
+   "7 crown",
+   "canadian whiskey",
+   "canadian whisky",
+   "canadian club",
+   "crown royal"
+  ],
+  "homemade": null
+ },
+ "blue curacao": {
+  "name": "Blue curaçao",
+  "type": "liqueur",
+  "category": "orange liqueur",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "blue curaçao",
+   "bols blue",
+   "blue curaçao liqueur",
+   "blue curacao liqueur"
+  ],
+  "homemade": null
+ },
+ "bourbon": {
+  "name": "Bourbon",
+  "type": "spirit",
+  "category": "whiskey",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "bourbon whisky",
+   "bourbon whiskey",
+   "kentucky bourbon",
+   "buffalo trace",
+   "maker's mark",
+   "makers mark",
+   "wild turkey",
+   "four rosés",
+   "four roses",
+   "elijah craig",
+   "bulleit bourbon",
+   "woodford reserve",
+   "old forester",
+   "evan williams",
+   "jim beam",
+   "knob creek"
+  ],
+  "homemade": null
+ },
+ "brandy": {
+  "name": "Brandy",
+  "type": "spirit",
+  "category": "brandy",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "grape brandy",
+   "e&j",
+   "christian brothers",
+   "spanish brandy",
+   "armagnac"
+  ],
+  "homemade": null
+ },
+ "brown sugar": {
+  "name": "Brown sugar",
+  "type": "sweetener",
+  "category": "sweetener",
+  "where": "pantry",
+  "shelf_days": null,
+  "aka": [
+   "light brown sugar",
+   "dark brown sugar"
+  ],
+  "homemade": null
+ },
+ "butter": {
+  "name": "Butter",
+  "type": "dairy",
+  "category": "dairy",
+  "where": "fridge",
+  "shelf_days": 30,
+  "aka": [
+   "unsalted butter"
+  ],
+  "homemade": null
+ },
+ "cachaca": {
+  "name": "Cachaça",
+  "type": "spirit",
+  "category": "cachaça",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "cachaça",
+   "leblon",
+   "novo fogo",
+   "ypioca",
+   "avua"
+  ],
+  "homemade": null
+ },
+ "campari": {
+  "name": "Campari",
+  "type": "liqueur",
+  "category": "aperitivo bitter",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "bitter campari",
+   "red bitter",
+   "campari bitter"
+  ],
+  "homemade": null
+ },
+ "celery salt": {
+  "name": "Celery salt",
+  "type": "spice",
+  "category": "seasoning",
+  "where": "pantry",
+  "shelf_days": null,
+  "aka": [],
+  "homemade": null
+ },
+ "chamomile syrup": {
+  "name": "Chamomile syrup",
+  "type": "syrup",
+  "category": "syrup",
+  "where": "fridge",
+  "shelf_days": 14,
+  "aka": [
+   "chamomile cordial"
+  ],
+  "homemade": "chamomile-syrup"
+ },
+ "chamomile tea": {
+  "name": "Chamomile tea",
+  "type": "other",
+  "category": "tea",
+  "where": "pantry",
+  "shelf_days": null,
+  "aka": [
+   "chamomile",
+   "dried chamomile"
+  ],
+  "homemade": null
+ },
+ "champagne": {
+  "name": "Champagne",
+  "type": "wine",
+  "category": "sparkling wine",
+  "where": "fridge",
+  "shelf_days": 1,
+  "aka": [
+   "sparkling wine",
+   "brut champagne",
+   "cava",
+   "cremant",
+   "crémant",
+   "dry sparkling wine"
+  ],
+  "homemade": null
+ },
+ "cherry liqueur": {
+  "name": "Cherry liqueur",
+  "type": "liqueur",
+  "category": "cherry liqueur",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "cherry heering",
+   "heering",
+   "luxardo sangue morlacco",
+   "sangue morlacco",
+   "cherry brandy",
+   "cherry brandy liqueur"
+  ],
+  "homemade": null
+ },
+ "cinnamon": {
+  "name": "Ground cinnamon",
+  "type": "spice",
+  "category": "ground spice",
+  "where": "pantry",
+  "shelf_days": null,
+  "aka": [
+   "ground cinnamon"
+  ],
+  "homemade": null
+ },
+ "cinnamon stick": {
+  "name": "Cinnamon stick",
+  "type": "spice",
+  "category": "whole spice",
+  "where": "pantry",
+  "shelf_days": null,
+  "aka": [
+   "cinnamon sticks",
+   "cinnamon quill"
+  ],
+  "homemade": null
+ },
+ "cinnamon syrup": {
+  "name": "Cinnamon syrup",
+  "type": "syrup",
+  "category": "syrup",
+  "where": "fridge",
+  "shelf_days": 30,
+  "aka": [
+   "cinnamon simple syrup"
+  ],
+  "homemade": "cinnamon-syrup"
+ },
+ "citric acid": {
+  "name": "Citric acid",
+  "type": "other",
+  "category": "acid",
+  "where": "pantry",
+  "shelf_days": null,
+  "aka": [
+   "sour salt"
+  ],
+  "homemade": null
+ },
+ "citrus vodka": {
+  "name": "Citrus vodka",
+  "type": "spirit",
+  "category": "vodka",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "vodka citron",
+   "citron vodka",
+   "lemon vodka",
+   "absolut citron",
+   "ketel one citroen"
+  ],
+  "homemade": null
+ },
+ "clamato juice": {
+  "name": "Clamato",
+  "type": "juice",
+  "category": "juice",
+  "where": "fridge",
+  "shelf_days": 7,
+  "aka": [
+   "clamato",
+   "mott's clamato"
+  ],
+  "homemade": null
+ },
+ "clove": {
+  "name": "Cloves",
+  "type": "spice",
+  "category": "whole spice",
+  "where": "pantry",
+  "shelf_days": null,
+  "aka": [
+   "cloves",
+   "whole cloves"
+  ],
+  "homemade": null
+ },
+ "coconut cream": {
+  "name": "Coconut cream (unsweetened)",
+  "type": "other",
+  "category": "coconut",
+  "where": "pantry",
+  "shelf_days": 5,
+  "aka": [
+   "coconut cream (unsweetened)",
+   "unsweetened coconut cream"
+  ],
+  "homemade": null
+ },
+ "coffee": {
+  "name": "Coffee",
+  "type": "mixer",
+  "category": "coffee",
+  "where": "pantry",
+  "shelf_days": null,
+  "aka": [
+   "hot coffee",
+   "brewed coffee",
+   "drip coffee"
+  ],
+  "homemade": null
+ },
+ "coffee beans": {
+  "name": "Coffee beans",
+  "type": "other",
+  "category": "coffee",
+  "where": "pantry",
+  "shelf_days": null,
+  "aka": [
+   "whole bean coffee",
+   "ground coffee"
+  ],
+  "homemade": null
+ },
+ "coffee liqueur": {
+  "name": "Coffee liqueur",
+  "type": "liqueur",
+  "category": "coffee liqueur",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "kahlúa",
+   "kahlua",
+   "mr black",
+   "mr. black",
+   "tia maria",
+   "tía maría",
+   "galliano ristretto",
+   "coffee liquor"
+  ],
+  "homemade": null
+ },
+ "cognac": {
+  "name": "Cognac",
+  "type": "spirit",
+  "category": "brandy",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "hennessy",
+   "remy martin",
+   "rémy martin",
+   "courvoisier",
+   "pierre ferrand",
+   "ferrand 1840",
+   "martell",
+   "vs cognac",
+   "vsop"
+  ],
+  "homemade": null
+ },
+ "cointreau": {
+  "name": "Cointreau",
+  "type": "liqueur",
+  "category": "orange liqueur",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "cointreau l'unique",
+   "premium triple sec"
+  ],
+  "homemade": null
+ },
+ "cola": {
+  "name": "Cola",
+  "type": "mixer",
+  "category": "soda",
+  "where": "pantry",
+  "shelf_days": 3,
+  "aka": [
+   "coke",
+   "coca-cola",
+   "coca cola",
+   "pepsi",
+   "mexican coke"
+  ],
+  "homemade": null
+ },
+ "cold brew concentrate": {
+  "name": "Cold brew concentrate",
+  "type": "mixer",
+  "category": "coffee",
+  "where": "fridge",
+  "shelf_days": 10,
+  "aka": [
+   "cold brew"
+  ],
+  "homemade": "cold-brew-concentrate"
+ },
+ "cranberry juice": {
+  "name": "Cranberry juice",
+  "type": "juice",
+  "category": "juice",
+  "where": "fridge",
+  "shelf_days": 14,
+  "aka": [
+   "cranberry juice cocktail",
+   "ocean spray",
+   "cranberry"
+  ],
+  "homemade": null
+ },
+ "cream of coconut": {
+  "name": "Cream of coconut",
+  "type": "mixer",
+  "category": "coconut",
+  "where": "pantry",
+  "shelf_days": 14,
+  "aka": [
+   "coco lopez",
+   "coco reàl",
+   "coco real",
+   "goya cream of coconut",
+   "sweetened cream of coconut"
+  ],
+  "homemade": null
+ },
+ "creme de cacao dark": {
+  "name": "Crème de cacao (dark)",
+  "type": "liqueur",
+  "category": "crème liqueur",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "creme de cacao (dark)",
+   "crème de cacao (dark)",
+   "crème de cacao dark",
+   "dark crème de cacao",
+   "dark creme de cacao",
+   "brown creme de cacao",
+   "brown crème de cacao",
+   "chocolate liqueur"
+  ],
+  "homemade": null
+ },
+ "creme de cacao white": {
+  "name": "Crème de cacao (white)",
+  "type": "liqueur",
+  "category": "crème liqueur",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "crème de cacao (white)",
+   "creme de cacao (white)",
+   "crème de cacao white",
+   "white creme de cacao",
+   "white crème de cacao",
+   "creme de cacao blanc",
+   "crème de cacao blanc",
+   "tempus fugit creme de cacao",
+   "tempus fugit crème de cacao"
+  ],
+  "homemade": null
+ },
+ "creme de cassis": {
+  "name": "Crème de cassis",
+  "type": "liqueur",
+  "category": "crème liqueur",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "crème de cassis",
+   "cassis",
+   "blackcurrant liqueur",
+   "crème de cassis de dijon",
+   "creme de cassis de dijon",
+   "lejay cassis"
+  ],
+  "homemade": null
+ },
+ "creme de menthe green": {
+  "name": "Crème de menthe (green)",
+  "type": "liqueur",
+  "category": "crème liqueur",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "creme de menthe (green)",
+   "crème de menthe (green)",
+   "crème de menthe green",
+   "green crème de menthe",
+   "green creme de menthe"
+  ],
+  "homemade": null
+ },
+ "creme de menthe white": {
+  "name": "Crème de menthe (white)",
+  "type": "liqueur",
+  "category": "crème liqueur",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "crème de menthe (white)",
+   "creme de menthe (white)",
+   "crème de menthe white",
+   "white creme de menthe",
+   "white crème de menthe",
+   "clear crème de menthe",
+   "clear creme de menthe",
+   "crème de menthe blanc",
+   "creme de menthe blanc"
+  ],
+  "homemade": null
+ },
+ "creme de mure": {
+  "name": "Crème de mûre",
+  "type": "liqueur",
+  "category": "crème liqueur",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "crème de mure",
+   "crème de mûre",
+   "blackberry liqueur",
+   "blackberry brandy"
+  ],
+  "homemade": null
+ },
+ "creme de violette": {
+  "name": "Crème de violette",
+  "type": "liqueur",
+  "category": "crème liqueur",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "crème de violette",
+   "violet liqueur",
+   "rothman & winter violette",
+   "creme yvette",
+   "crème yvette"
+  ],
+  "homemade": null
+ },
+ "cucumber": {
+  "name": "Cucumber",
+  "type": "fruit",
+  "category": "vegetable",
+  "where": "fridge",
+  "shelf_days": 7,
+  "aka": [
+   "english cucumber",
+   "persian cucumber"
+  ],
+  "homemade": null
+ },
+ "cynar": {
+  "name": "Cynar",
+  "type": "liqueur",
+  "category": "amaro",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "artichoke amaro"
+  ],
+  "homemade": null
+ },
+ "dark rum": {
+  "name": "Dark rum",
+  "type": "spirit",
+  "category": "rum",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "black rum",
+   "gosling's",
+   "goslings",
+   "gosling's black seal",
+   "myers's",
+   "myers rum",
+   "black seal"
+  ],
+  "homemade": null
+ },
+ "demerara rum": {
+  "name": "Demerara rum",
+  "type": "spirit",
+  "category": "rum",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "guyanese rum",
+   "el dorado",
+   "lemon hart 151",
+   "hamilton 151",
+   "lemon hart"
+  ],
+  "homemade": null
+ },
+ "demerara sugar": {
+  "name": "Demerara sugar",
+  "type": "sweetener",
+  "category": "sweetener",
+  "where": "pantry",
+  "shelf_days": null,
+  "aka": [
+   "turbinado sugar",
+   "raw sugar",
+   "sugar in the raw"
+  ],
+  "homemade": null
+ },
+ "demerara syrup": {
+  "name": "Demerara syrup",
+  "type": "syrup",
+  "category": "syrup",
+  "where": "fridge",
+  "shelf_days": 60,
+  "aka": [
+   "demerara sugar syrup",
+   "turbinado syrup",
+   "brown sugar syrup",
+   "raw sugar syrup"
+  ],
+  "homemade": "demerara-syrup"
+ },
+ "donn's mix": {
+  "name": "Donn's Mix",
+  "type": "syrup",
+  "category": "tiki mix",
+  "where": "fridge",
+  "shelf_days": 5,
+  "aka": [
+   "donns mix",
+   "don's mix",
+   "spices #4"
+  ],
+  "homemade": "donns-mix"
+ },
+ "drambuie": {
+  "name": "Drambuie",
+  "type": "liqueur",
+  "category": "herbal liqueur",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "scotch honey liqueur"
+  ],
+  "homemade": null
+ },
+ "dried hibiscus": {
+  "name": "Dried hibiscus",
+  "type": "other",
+  "category": "tea",
+  "where": "pantry",
+  "shelf_days": null,
+  "aka": [
+   "flor de jamaica",
+   "hibiscus flowers"
+  ],
+  "homemade": null
+ },
+ "dry vermouth": {
+  "name": "Dry vermouth",
+  "type": "fortified-wine",
+  "category": "vermouth",
+  "where": "fridge",
+  "shelf_days": 30,
+  "aka": [
+   "french vermouth",
+   "white vermouth (dry)",
+   "noilly prat",
+   "noilly prat extra dry",
+   "dolin dry",
+   "dolin",
+   "martini extra dry",
+   "martini & rossi extra dry",
+   "cinzano extra dry"
+  ],
+  "homemade": null
+ },
+ "dry white wine": {
+  "name": "Dry white wine",
+  "type": "wine",
+  "category": "wine",
+  "where": "fridge",
+  "shelf_days": 3,
+  "aka": [
+   "white wine",
+   "sauvignon blanc",
+   "pinot grigio",
+   "aligoté",
+   "aligote",
+   "albarino",
+   "albariño"
+  ],
+  "homemade": null
+ },
+ "egg white": {
+  "name": "Egg white",
+  "type": "egg",
+  "category": "egg",
+  "where": "fridge",
+  "shelf_days": 2,
+  "aka": [
+   "egg whites",
+   "pasteurized egg white",
+   "fresh egg white"
+  ],
+  "homemade": null
+ },
+ "egg yolk": {
+  "name": "Egg yolk",
+  "type": "egg",
+  "category": "egg",
+  "where": "fridge",
+  "shelf_days": 2,
+  "aka": [
+   "yolk"
+  ],
+  "homemade": null
+ },
+ "elderflower cordial": {
+  "name": "Elderflower cordial",
+  "type": "syrup",
+  "category": "cordial",
+  "where": "fridge",
+  "shelf_days": 30,
+  "aka": [
+   "elderflower syrup",
+   "bottlegreen elderflower",
+   "belvoir elderflower",
+   "monin elderflower"
+  ],
+  "homemade": null
+ },
+ "elderflower liqueur": {
+  "name": "Elderflower liqueur",
+  "type": "liqueur",
+  "category": "floral liqueur",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "st-germain",
+   "st germain",
+   "saint germain",
+   "st. germain",
+   "giffard elderflower"
+  ],
+  "homemade": null
+ },
+ "espresso": {
+  "name": "Espresso",
+  "type": "mixer",
+  "category": "coffee",
+  "where": "pantry",
+  "shelf_days": null,
+  "aka": [
+   "espresso shot",
+   "fresh espresso",
+   "nespresso"
+  ],
+  "homemade": null
+ },
+ "falernum": {
+  "name": "Falernum",
+  "type": "liqueur",
+  "category": "spice liqueur",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "velvet falernum",
+   "john d. taylor's velvet falernum",
+   "falernum syrup"
+  ],
+  "homemade": "falernum"
+ },
+ "fernet branca": {
+  "name": "Fernet-Branca",
+  "type": "liqueur",
+  "category": "amaro",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "fernet-branca",
+   "fernet",
+   "branca"
+  ],
+  "homemade": null
+ },
+ "fino sherry": {
+  "name": "Fino sherry",
+  "type": "fortified-wine",
+  "category": "sherry",
+  "where": "fridge",
+  "shelf_days": 7,
+  "aka": [
+   "fino",
+   "manzanilla",
+   "tio pepe",
+   "dry sherry",
+   "la gitana"
+  ],
+  "homemade": null
+ },
+ "galliano": {
+  "name": "Galliano",
+  "type": "liqueur",
+  "category": "herbal liqueur",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "galliano l'autentico"
+  ],
+  "homemade": null
+ },
+ "gin": {
+  "name": "Gin",
+  "type": "spirit",
+  "category": "gin",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "london dry gin",
+   "dry gin",
+   "london dry",
+   "tanqueray",
+   "beefeater",
+   "bombay sapphire",
+   "hendrick's",
+   "hendricks",
+   "plymouth gin",
+   "aviation gin",
+   "sipsmith",
+   "fords gin"
+  ],
+  "homemade": null
+ },
+ "ginger": {
+  "name": "Fresh ginger",
+  "type": "spice",
+  "category": "spice",
+  "where": "fridge",
+  "shelf_days": 21,
+  "aka": [
+   "fresh ginger",
+   "ginger root",
+   "ginger slice"
+  ],
+  "homemade": null
+ },
+ "ginger ale": {
+  "name": "Ginger ale",
+  "type": "mixer",
+  "category": "soda",
+  "where": "pantry",
+  "shelf_days": 3,
+  "aka": [
+   "canada dry",
+   "schweppes ginger ale",
+   "fever-tree ginger ale",
+   "seagram's ginger ale"
+  ],
+  "homemade": null
+ },
+ "ginger beer": {
+  "name": "Ginger beer",
+  "type": "mixer",
+  "category": "soda",
+  "where": "pantry",
+  "shelf_days": 3,
+  "aka": [
+   "fever-tree ginger beer",
+   "fever tree ginger beer",
+   "bundaberg",
+   "bundaberg ginger beer",
+   "q ginger beer",
+   "reed's",
+   "goslings ginger beer",
+   "cock 'n bull"
+  ],
+  "homemade": null
+ },
+ "ginger syrup": {
+  "name": "Ginger syrup",
+  "type": "syrup",
+  "category": "syrup",
+  "where": "fridge",
+  "shelf_days": 14,
+  "aka": [
+   "ginger simple syrup"
+  ],
+  "homemade": "ginger-syrup"
+ },
+ "gold rum": {
+  "name": "Gold rum",
+  "type": "spirit",
+  "category": "rum",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "amber rum",
+   "puerto rican gold rum",
+   "bacardi gold",
+   "oro rum"
+  ],
+  "homemade": null
+ },
+ "grand marnier": {
+  "name": "Grand Marnier",
+  "type": "liqueur",
+  "category": "orange liqueur",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "grand marnier cordon rouge",
+   "cognac orange liqueur"
+  ],
+  "homemade": null
+ },
+ "grapefruit": {
+  "name": "Grapefruit",
+  "type": "fruit",
+  "category": "citrus",
+  "where": "fridge",
+  "shelf_days": 21,
+  "aka": [
+   "pink grapefruit"
+  ],
+  "homemade": null
+ },
+ "grapefruit juice": {
+  "name": "Grapefruit juice",
+  "type": "juice",
+  "category": "citrus juice",
+  "where": "fridge",
+  "shelf_days": 2,
+  "aka": [
+   "pink grapefruit juice",
+   "white grapefruit juice",
+   "fresh grapefruit juice"
+  ],
+  "homemade": null
+ },
+ "grapefruit soda": {
+  "name": "Grapefruit soda",
+  "type": "mixer",
+  "category": "soda",
+  "where": "pantry",
+  "shelf_days": 3,
+  "aka": [
+   "jarritos toronja",
+   "jarritos grapefruit",
+   "squirt",
+   "fresca",
+   "ting",
+   "pink grapefruit soda",
+   "fever-tree pink grapefruit"
+  ],
+  "homemade": null
+ },
+ "grappa": {
+  "name": "Grappa",
+  "type": "spirit",
+  "category": "brandy",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "nonino grappa"
+  ],
+  "homemade": null
+ },
+ "green chartreuse": {
+  "name": "Green Chartreuse",
+  "type": "liqueur",
+  "category": "herbal liqueur",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "chartreuse",
+   "chartreuse verte",
+   "chartreuse green"
+  ],
+  "homemade": null
+ },
+ "grenadine": {
+  "name": "Grenadine",
+  "type": "syrup",
+  "category": "syrup",
+  "where": "fridge",
+  "shelf_days": 30,
+  "aka": [
+   "grenadine syrup",
+   "pomegranate syrup",
+   "rose's grenadine",
+   "rosé's grenadine",
+   "liber & co grenadine"
+  ],
+  "homemade": "grenadine"
+ },
+ "hazelnut liqueur": {
+  "name": "Hazelnut liqueur",
+  "type": "liqueur",
+  "category": "nut liqueur",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "frangelico"
+  ],
+  "homemade": null
+ },
+ "heavy cream": {
+  "name": "Heavy cream",
+  "type": "dairy",
+  "category": "dairy",
+  "where": "fridge",
+  "shelf_days": 7,
+  "aka": [
+   "cream",
+   "fresh cream",
+   "double cream",
+   "whipping cream",
+   "heavy whipping cream"
+  ],
+  "homemade": null
+ },
+ "hibiscus tea": {
+  "name": "Hibiscus tea",
+  "type": "mixer",
+  "category": "tea",
+  "where": "fridge",
+  "shelf_days": 5,
+  "aka": [
+   "agua de jamaica concentrate",
+   "jamaica"
+  ],
+  "homemade": "hibiscus-tea"
+ },
+ "honey": {
+  "name": "Honey",
+  "type": "sweetener",
+  "category": "sweetener",
+  "where": "pantry",
+  "shelf_days": null,
+  "aka": [
+   "raw honey",
+   "clover honey"
+  ],
+  "homemade": null
+ },
+ "honey ginger syrup": {
+  "name": "Honey-ginger syrup",
+  "type": "syrup",
+  "category": "syrup",
+  "where": "fridge",
+  "shelf_days": 14,
+  "aka": [
+   "honey-ginger syrup",
+   "ginger honey syrup"
+  ],
+  "homemade": "honey-ginger-syrup"
+ },
+ "honey syrup": {
+  "name": "Honey syrup",
+  "type": "syrup",
+  "category": "syrup",
+  "where": "fridge",
+  "shelf_days": 30,
+  "aka": [
+   "honey mix"
+  ],
+  "homemade": "honey-syrup"
+ },
+ "hot buttered rum batter": {
+  "name": "Hot buttered rum batter",
+  "type": "other",
+  "category": "batter",
+  "where": "fridge",
+  "shelf_days": 30,
+  "aka": [
+   "buttered rum batter"
+  ],
+  "homemade": "hot-buttered-rum-batter"
+ },
+ "hot sauce": {
+  "name": "Hot sauce",
+  "type": "other",
+  "category": "savory",
+  "where": "pantry",
+  "shelf_days": null,
+  "aka": [
+   "tabasco",
+   "valentina",
+   "cholula",
+   "tapatio",
+   "tapatío",
+   "chili sauce"
+  ],
+  "homemade": null
+ },
+ "hot water": {
+  "name": "Hot water",
+  "type": "other",
+  "category": "water",
+  "where": "pantry",
+  "shelf_days": null,
+  "aka": [
+   "boiling water"
+  ],
+  "homemade": null
+ },
+ "iced tea": {
+  "name": "Iced tea",
+  "type": "mixer",
+  "category": "tea",
+  "where": "fridge",
+  "shelf_days": 3,
+  "aka": [
+   "unsweetened iced tea",
+   "black tea",
+   "sweet tea"
+  ],
+  "homemade": null
+ },
+ "irish cream": {
+  "name": "Irish cream",
+  "type": "liqueur",
+  "category": "cream liqueur",
+  "where": "fridge",
+  "shelf_days": 180,
+  "aka": [
+   "baileys",
+   "bailey's",
+   "baileys irish cream",
+   "carolans",
+   "carolan's",
+   "kerrygold irish cream",
+   "kerrygold",
+   "irish cream liqueur"
+  ],
+  "homemade": null
+ },
+ "irish whiskey": {
+  "name": "Irish whiskey",
+  "type": "spirit",
+  "category": "whiskey",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "irish whisky",
+   "jameson",
+   "bushmills",
+   "tullamore dew",
+   "tullamore d.e.w.",
+   "powers",
+   "redbreast",
+   "teeling"
+  ],
+  "homemade": null
+ },
+ "islay scotch": {
+  "name": "Islay Scotch (peated)",
+  "type": "spirit",
+  "category": "whiskey",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "islay scotch (peated)",
+   "peated scotch",
+   "islay whisky",
+   "islay whiskey",
+   "smoky scotch",
+   "laphroaig",
+   "lagavulin",
+   "ardbeg",
+   "caol ila",
+   "bowmore",
+   "islay single malt"
+  ],
+  "homemade": null
+ },
+ "jalapeno": {
+  "name": "Jalapeño",
+  "type": "fruit",
+  "category": "chili",
+  "where": "fridge",
+  "shelf_days": 10,
+  "aka": [
+   "jalapeño",
+   "jalapeno pepper",
+   "serrano"
+  ],
+  "homemade": null
+ },
+ "jamaican rum": {
+  "name": "Jamaican rum",
+  "type": "spirit",
+  "category": "rum",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "jamaica rum",
+   "appleton",
+   "smith & cross",
+   "smith and cross",
+   "hamilton jamaican",
+   "worthy park"
+  ],
+  "homemade": null
+ },
+ "japanese whisky": {
+  "name": "Japanese whisky",
+  "type": "spirit",
+  "category": "whiskey",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "japanese whiskey",
+   "suntory toki",
+   "toki",
+   "nikka from the barrel",
+   "hibiki",
+   "kakubin"
+  ],
+  "homemade": null
+ },
+ "lager": {
+  "name": "Lager",
+  "type": "beer",
+  "category": "beer",
+  "where": "fridge",
+  "shelf_days": 1,
+  "aka": [
+   "beer",
+   "pilsner",
+   "light beer"
+  ],
+  "homemade": null
+ },
+ "lemon": {
+  "name": "Lemon",
+  "type": "fruit",
+  "category": "citrus",
+  "where": "fridge",
+  "shelf_days": 21,
+  "aka": [
+   "lemons",
+   "lemon wedge"
+  ],
+  "homemade": null
+ },
+ "lemon juice": {
+  "name": "Lemon juice",
+  "type": "juice",
+  "category": "citrus juice",
+  "where": "fridge",
+  "shelf_days": 1,
+  "aka": [
+   "fresh lemon juice",
+   "freshly squeezed lemon juice"
+  ],
+  "homemade": null
+ },
+ "lemon-lime soda": {
+  "name": "Lemon-lime soda",
+  "type": "mixer",
+  "category": "soda",
+  "where": "pantry",
+  "shelf_days": 3,
+  "aka": [
+   "sprite",
+   "7 up",
+   "7up",
+   "seven up",
+   "british lemonade",
+   "gaseosa",
+   "lemon soda"
+  ],
+  "homemade": null
+ },
+ "lemonade": {
+  "name": "Lemonade",
+  "type": "mixer",
+  "category": "soft drink",
+  "where": "fridge",
+  "shelf_days": 5,
+  "aka": [
+   "still lemonade",
+   "american lemonade"
+  ],
+  "homemade": null
+ },
+ "licor 43": {
+  "name": "Licor 43",
+  "type": "liqueur",
+  "category": "vanilla liqueur",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "cuarenta y tres",
+   "43"
+  ],
+  "homemade": null
+ },
+ "lillet blanc": {
+  "name": "Lillet Blanc",
+  "type": "fortified-wine",
+  "category": "aromatized wine",
+  "where": "fridge",
+  "shelf_days": 30,
+  "aka": [
+   "lillet",
+   "kina lillet",
+   "cocchi americano",
+   "cocchi aperitivo americano"
+  ],
+  "homemade": null
+ },
+ "lime": {
+  "name": "Lime",
+  "type": "fruit",
+  "category": "citrus",
+  "where": "fridge",
+  "shelf_days": 21,
+  "aka": [
+   "limes",
+   "lime wedge",
+   "fresh lime"
+  ],
+  "homemade": null
+ },
+ "lime cordial": {
+  "name": "Lime cordial",
+  "type": "syrup",
+  "category": "cordial",
+  "where": "fridge",
+  "shelf_days": 30,
+  "aka": [
+   "rose's lime juice",
+   "rosé's lime juice",
+   "roses lime",
+   "rosés lime",
+   "rosé's lime",
+   "rose's lime",
+   "sweetened lime juice"
+  ],
+  "homemade": "lime-cordial"
+ },
+ "lime juice": {
+  "name": "Lime juice",
+  "type": "juice",
+  "category": "citrus juice",
+  "where": "fridge",
+  "shelf_days": 1,
+  "aka": [
+   "fresh lime juice",
+   "freshly squeezed lime juice"
+  ],
+  "homemade": null
+ },
+ "limoncello": {
+  "name": "Limoncello",
+  "type": "liqueur",
+  "category": "fruit liqueur",
+  "where": "freezer",
+  "shelf_days": null,
+  "aka": [
+   "lemon liqueur",
+   "pallini"
+  ],
+  "homemade": null
+ },
+ "maple syrup": {
+  "name": "Maple syrup",
+  "type": "sweetener",
+  "category": "sweetener",
+  "where": "fridge",
+  "shelf_days": 180,
+  "aka": [
+   "pure maple syrup"
+  ],
+  "homemade": null
+ },
+ "maraschino liqueur": {
+  "name": "Maraschino liqueur",
+  "type": "liqueur",
+  "category": "cherry liqueur",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "maraschino",
+   "luxardo",
+   "luxardo maraschino",
+   "maraska"
+  ],
+  "homemade": null
+ },
+ "melon liqueur": {
+  "name": "Melon liqueur",
+  "type": "liqueur",
+  "category": "fruit liqueur",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "midori"
+  ],
+  "homemade": null
+ },
+ "mexican lager": {
+  "name": "Mexican lager",
+  "type": "beer",
+  "category": "beer",
+  "where": "fridge",
+  "shelf_days": 1,
+  "aka": [
+   "corona",
+   "modelo",
+   "modelo especial",
+   "pacifico",
+   "tecate",
+   "dos equis",
+   "victoria"
+  ],
+  "homemade": null
+ },
+ "mezcal": {
+  "name": "Mezcal",
+  "type": "spirit",
+  "category": "mezcal",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "mescal",
+   "del maguey vida",
+   "del maguey",
+   "montelobos",
+   "ilegal mezcal",
+   "400 conejos",
+   "espadin mezcal"
+  ],
+  "homemade": null
+ },
+ "mint": {
+  "name": "Mint",
+  "type": "herb",
+  "category": "herb",
+  "where": "fridge",
+  "shelf_days": 5,
+  "aka": [
+   "fresh mint",
+   "spearmint",
+   "mint leaves",
+   "mint sprig"
+  ],
+  "homemade": null
+ },
+ "navy rum": {
+  "name": "Navy rum",
+  "type": "spirit",
+  "category": "rum",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "pusser's",
+   "pussers",
+   "pusser's rum",
+   "british navy rum"
+  ],
+  "homemade": null
+ },
+ "nutmeg": {
+  "name": "Nutmeg",
+  "type": "spice",
+  "category": "whole spice",
+  "where": "pantry",
+  "shelf_days": null,
+  "aka": [
+   "whole nutmeg",
+   "grated nutmeg"
+  ],
+  "homemade": null
+ },
+ "old tom gin": {
+  "name": "Old Tom gin",
+  "type": "spirit",
+  "category": "gin",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "old tom",
+   "hayman's old tom",
+   "ransom old tom"
+  ],
+  "homemade": null
+ },
+ "oleo saccharum": {
+  "name": "Oleo saccharum",
+  "type": "syrup",
+  "category": "syrup",
+  "where": "fridge",
+  "shelf_days": 14,
+  "aka": [
+   "oleo",
+   "citrus oleo"
+  ],
+  "homemade": "oleo-saccharum"
+ },
+ "olive brine": {
+  "name": "Olive brine",
+  "type": "other",
+  "category": "savory",
+  "where": "fridge",
+  "shelf_days": 60,
+  "aka": [
+   "olive juice"
+  ],
+  "homemade": null
+ },
+ "orange": {
+  "name": "Orange",
+  "type": "fruit",
+  "category": "citrus",
+  "where": "fridge",
+  "shelf_days": 21,
+  "aka": [
+   "oranges",
+   "navel orange"
+  ],
+  "homemade": null
+ },
+ "orange bitters": {
+  "name": "Orange bitters",
+  "type": "bitters",
+  "category": "orange bitters",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "regans orange bitters",
+   "regans' orange bitters no. 6",
+   "angostura orange",
+   "fee brothers orange"
+  ],
+  "homemade": null
+ },
+ "orange curacao": {
+  "name": "Orange curaçao",
+  "type": "liqueur",
+  "category": "orange liqueur",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "orange curaçao",
+   "curaçao",
+   "curacao",
+   "dry curacao",
+   "dry curaçao",
+   "pierre ferrand dry curacao",
+   "pierre ferrand dry curaçao",
+   "senior curaçao",
+   "senior curacao"
+  ],
+  "homemade": null
+ },
+ "orange flower water": {
+  "name": "Orange flower water",
+  "type": "other",
+  "category": "extract",
+  "where": "pantry",
+  "shelf_days": null,
+  "aka": [
+   "orange blossom water",
+   "orange flower",
+   "fleur d'oranger"
+  ],
+  "homemade": null
+ },
+ "orange juice": {
+  "name": "Orange juice",
+  "type": "juice",
+  "category": "citrus juice",
+  "where": "fridge",
+  "shelf_days": 2,
+  "aka": [
+   "oj",
+   "fresh orange juice",
+   "freshly squeezed orange juice"
+  ],
+  "homemade": null
+ },
+ "orange marmalade": {
+  "name": "Orange marmalade",
+  "type": "other",
+  "category": "preserve",
+  "where": "fridge",
+  "shelf_days": 90,
+  "aka": [
+   "marmalade",
+   "seville orange marmalade"
+  ],
+  "homemade": null
+ },
+ "orgeat": {
+  "name": "Orgeat",
+  "type": "syrup",
+  "category": "syrup",
+  "where": "fridge",
+  "shelf_days": 21,
+  "aka": [
+   "orgeat syrup",
+   "almond syrup",
+   "small hand foods orgeat",
+   "liber & co orgeat",
+   "latitude 29 orgeat"
+  ],
+  "homemade": "orgeat"
+ },
+ "overproof rum": {
+  "name": "Overproof rum",
+  "type": "spirit",
+  "category": "rum",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "wray & nephew",
+   "wray and nephew",
+   "jamaican overproof rum",
+   "rum 151"
+  ],
+  "homemade": null
+ },
+ "palo cortado sherry": {
+  "name": "Palo cortado sherry",
+  "type": "fortified-wine",
+  "category": "sherry",
+  "where": "fridge",
+  "shelf_days": 30,
+  "aka": [
+   "palo cortado"
+  ],
+  "homemade": null
+ },
+ "passion fruit liqueur": {
+  "name": "Passion fruit liqueur",
+  "type": "liqueur",
+  "category": "fruit liqueur",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "passoa",
+   "passoã",
+   "chinola",
+   "giffard passion fruit"
+  ],
+  "homemade": null
+ },
+ "passion fruit puree": {
+  "name": "Passion fruit purée",
+  "type": "juice",
+  "category": "fruit purée",
+  "where": "freezer",
+  "shelf_days": 3,
+  "aka": [
+   "passion fruit purée",
+   "passion fruit juice",
+   "passionfruit puree",
+   "maracuya puree",
+   "boiron passion fruit"
+  ],
+  "homemade": null
+ },
+ "passion fruit syrup": {
+  "name": "Passion fruit syrup",
+  "type": "syrup",
+  "category": "syrup",
+  "where": "fridge",
+  "shelf_days": 14,
+  "aka": [
+   "passionfruit syrup",
+   "monin passion fruit"
+  ],
+  "homemade": "passion-fruit-syrup"
+ },
+ "pastis": {
+  "name": "Pastis / anise liqueur",
+  "type": "liqueur",
+  "category": "anise",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "pastis / anise liqueur",
+   "pernod",
+   "ricard",
+   "herbsaint",
+   "anisette"
+  ],
+  "homemade": null
+ },
+ "peach": {
+  "name": "Peach",
+  "type": "fruit",
+  "category": "fruit",
+  "where": "pantry",
+  "shelf_days": 4,
+  "aka": [
+   "peaches",
+   "white peach",
+   "yellow peach"
+  ],
+  "homemade": null
+ },
+ "peach liqueur": {
+  "name": "Peach liqueur",
+  "type": "liqueur",
+  "category": "fruit liqueur",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "peach brandy",
+   "creme de peche",
+   "crème de peche",
+   "crème de pêche",
+   "giffard peche"
+  ],
+  "homemade": null
+ },
+ "peach schnapps": {
+  "name": "Peach schnapps",
+  "type": "liqueur",
+  "category": "fruit liqueur",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "peachtree",
+   "dekuyper peachtree",
+   "archers",
+   "archers peach schnapps"
+  ],
+  "homemade": null
+ },
+ "peach syrup": {
+  "name": "Peach syrup",
+  "type": "syrup",
+  "category": "syrup",
+  "where": "fridge",
+  "shelf_days": 14,
+  "aka": [
+   "peach nectar"
+  ],
+  "homemade": "peach-syrup"
+ },
+ "peychaud's bitters": {
+  "name": "Peychaud's bitters",
+  "type": "bitters",
+  "category": "aromatic bitters",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "peychauds",
+   "peychaud's",
+   "peychaud",
+   "creole bitters"
+  ],
+  "homemade": null
+ },
+ "pickle brine": {
+  "name": "Pickle brine",
+  "type": "other",
+  "category": "savory",
+  "where": "fridge",
+  "shelf_days": 60,
+  "aka": [
+   "pickle juice",
+   "dill pickle brine"
+  ],
+  "homemade": null
+ },
+ "pimm's no. 1": {
+  "name": "Pimm's No. 1",
+  "type": "liqueur",
+  "category": "gin liqueur",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "pimms",
+   "pimm's",
+   "pimms no 1",
+   "pimm's cup"
+  ],
+  "homemade": null
+ },
+ "pineapple chunk": {
+  "name": "Pineapple",
+  "type": "fruit",
+  "category": "fruit",
+  "where": "fridge",
+  "shelf_days": 4,
+  "aka": [
+   "pineapple",
+   "fresh pineapple",
+   "pineapple chunks"
+  ],
+  "homemade": null
+ },
+ "pineapple juice": {
+  "name": "Pineapple juice",
+  "type": "juice",
+  "category": "juice",
+  "where": "fridge",
+  "shelf_days": 5,
+  "aka": [
+   "fresh pineapple juice",
+   "dole pineapple juice"
+  ],
+  "homemade": null
+ },
+ "pisco": {
+  "name": "Pisco",
+  "type": "spirit",
+  "category": "brandy",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "peruvian pisco",
+   "chilean pisco",
+   "pisco quebranta",
+   "barsol",
+   "capurro",
+   "macchu pisco"
+  ],
+  "homemade": null
+ },
+ "pomegranate juice": {
+  "name": "Pomegranate juice",
+  "type": "juice",
+  "category": "juice",
+  "where": "fridge",
+  "shelf_days": 7,
+  "aka": [
+   "pom",
+   "pom wonderful"
+  ],
+  "homemade": null
+ },
+ "prosecco": {
+  "name": "Prosecco",
+  "type": "wine",
+  "category": "sparkling wine",
+  "where": "fridge",
+  "shelf_days": 1,
+  "aka": [
+   "prosécco",
+   "la marca",
+   "mionetto",
+   "italian sparkling wine"
+  ],
+  "homemade": null
+ },
+ "punt e mes": {
+  "name": "Punt e Mes",
+  "type": "fortified-wine",
+  "category": "vermouth",
+  "where": "fridge",
+  "shelf_days": 30,
+  "aka": [
+   "carpano punt e mes"
+  ],
+  "homemade": null
+ },
+ "raspberry": {
+  "name": "Raspberries",
+  "type": "fruit",
+  "category": "berries",
+  "where": "fridge",
+  "shelf_days": 3,
+  "aka": [
+   "raspberries",
+   "fresh raspberries"
+  ],
+  "homemade": null
+ },
+ "raspberry liqueur": {
+  "name": "Raspberry liqueur",
+  "type": "liqueur",
+  "category": "fruit liqueur",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "chambord",
+   "black raspberry liqueur",
+   "crème de framboise",
+   "creme de framboise"
+  ],
+  "homemade": null
+ },
+ "raspberry syrup": {
+  "name": "Raspberry syrup",
+  "type": "syrup",
+  "category": "syrup",
+  "where": "fridge",
+  "shelf_days": 14,
+  "aka": [
+   "raspberry simple syrup"
+  ],
+  "homemade": "raspberry-syrup"
+ },
+ "red chili": {
+  "name": "Red chili",
+  "type": "fruit",
+  "category": "chili",
+  "where": "fridge",
+  "shelf_days": 10,
+  "aka": [
+   "red chili pepper",
+   "fresno chili",
+   "red chile",
+   "thai chili"
+  ],
+  "homemade": null
+ },
+ "red wine": {
+  "name": "Red wine",
+  "type": "wine",
+  "category": "wine",
+  "where": "bar",
+  "shelf_days": 3,
+  "aka": [
+   "dry red wine",
+   "tempranillo",
+   "rioja",
+   "malbec",
+   "shiraz",
+   "garnacha"
+  ],
+  "homemade": null
+ },
+ "rhum agricole": {
+  "name": "Rhum agricole",
+  "type": "spirit",
+  "category": "rum",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "agricole",
+   "martinique rhum",
+   "rhum clement",
+   "rhum j.m",
+   "neisson",
+   "la favorite"
+  ],
+  "homemade": null
+ },
+ "rich simple syrup": {
+  "name": "Rich simple syrup",
+  "type": "syrup",
+  "category": "syrup",
+  "where": "fridge",
+  "shelf_days": 60,
+  "aka": [
+   "rich syrup",
+   "2:1 syrup",
+   "rich sugar syrup"
+  ],
+  "homemade": "rich-simple-syrup"
+ },
+ "rose wine": {
+  "name": "Rosé wine",
+  "type": "wine",
+  "category": "wine",
+  "where": "fridge",
+  "shelf_days": 3,
+  "aka": [
+   "rosé wine",
+   "rose",
+   "rosé"
+  ],
+  "homemade": null
+ },
+ "rye whiskey": {
+  "name": "Rye whiskey",
+  "type": "spirit",
+  "category": "whiskey",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "rye whisky",
+   "rye",
+   "straight rye",
+   "rittenhouse",
+   "rittenhouse rye",
+   "old overholt",
+   "sazerac rye",
+   "bulleit rye",
+   "wild turkey rye",
+   "high west rye",
+   "pikesville"
+  ],
+  "homemade": null
+ },
+ "salt": {
+  "name": "Salt",
+  "type": "spice",
+  "category": "seasoning",
+  "where": "pantry",
+  "shelf_days": null,
+  "aka": [
+   "kosher salt",
+   "sea salt",
+   "saline",
+   "flaky salt"
+  ],
+  "homemade": null
+ },
+ "scotch whisky": {
+  "name": "Scotch whisky (blended)",
+  "type": "spirit",
+  "category": "whiskey",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "scotch whiskey (blended)",
+   "scotch whisky (blended)",
+   "scotch whiskey",
+   "scotch",
+   "blended scotch",
+   "johnnie walker",
+   "johnnie walker black",
+   "famous grouse",
+   "monkey shoulder",
+   "dewar's",
+   "dewars",
+   "chivas regal",
+   "compass box"
+  ],
+  "homemade": null
+ },
+ "simple syrup": {
+  "name": "Simple syrup",
+  "type": "syrup",
+  "category": "syrup",
+  "where": "fridge",
+  "shelf_days": 30,
+  "aka": [
+   "sugar syrup",
+   "1:1 syrup",
+   "gomme",
+   "bar syrup"
+  ],
+  "homemade": "simple-syrup"
+ },
+ "sloe gin": {
+  "name": "Sloe gin",
+  "type": "liqueur",
+  "category": "gin",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "plymouth sloe gin",
+   "hayman's sloe gin"
+  ],
+  "homemade": null
+ },
+ "soda water": {
+  "name": "Soda water",
+  "type": "mixer",
+  "category": "soda",
+  "where": "pantry",
+  "shelf_days": 3,
+  "aka": [
+   "club soda",
+   "seltzer",
+   "sparkling water",
+   "carbonated water",
+   "fever-tree soda water",
+   "q club soda"
+  ],
+  "homemade": null
+ },
+ "sour apple schnapps": {
+  "name": "Sour apple schnapps",
+  "type": "liqueur",
+  "category": "fruit liqueur",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "apple schnapps",
+   "apple pucker",
+   "sour apple pucker",
+   "dekuyper sour apple"
+  ],
+  "homemade": null
+ },
+ "sparkling apple juice": {
+  "name": "Sparkling apple juice",
+  "type": "mixer",
+  "category": "soft drink",
+  "where": "fridge",
+  "shelf_days": 3,
+  "aka": [
+   "sparkling cider (non-alcoholic)",
+   "martinelli's"
+  ],
+  "homemade": null
+ },
+ "sparkling mineral water": {
+  "name": "Sparkling mineral water",
+  "type": "mixer",
+  "category": "soda",
+  "where": "pantry",
+  "shelf_days": 3,
+  "aka": [
+   "topo chico",
+   "mineral water",
+   "san pellegrino",
+   "perrier",
+   "gerolsteiner"
+  ],
+  "homemade": null
+ },
+ "spiced rum": {
+  "name": "Spiced rum",
+  "type": "spirit",
+  "category": "rum",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "captain morgan",
+   "sailor jerry",
+   "kraken",
+   "chairman's reserve spiced"
+  ],
+  "homemade": null
+ },
+ "star anise": {
+  "name": "Star anise",
+  "type": "spice",
+  "category": "whole spice",
+  "where": "pantry",
+  "shelf_days": null,
+  "aka": [],
+  "homemade": null
+ },
+ "strawberry": {
+  "name": "Strawberries",
+  "type": "fruit",
+  "category": "berries",
+  "where": "fridge",
+  "shelf_days": 4,
+  "aka": [
+   "strawberries",
+   "frozen strawberries"
+  ],
+  "homemade": null
+ },
+ "strawberry syrup": {
+  "name": "Strawberry syrup",
+  "type": "syrup",
+  "category": "syrup",
+  "where": "fridge",
+  "shelf_days": 14,
+  "aka": [],
+  "homemade": "strawberry-syrup"
+ },
+ "sugar": {
+  "name": "Sugar",
+  "type": "sweetener",
+  "category": "sweetener",
+  "where": "pantry",
+  "shelf_days": null,
+  "aka": [
+   "white sugar",
+   "granulated sugar",
+   "cane sugar",
+   "white cane sugar"
+  ],
+  "homemade": null
+ },
+ "sugar cube": {
+  "name": "Sugar cube",
+  "type": "sweetener",
+  "category": "sweetener",
+  "where": "pantry",
+  "shelf_days": null,
+  "aka": [
+   "sugar cubes",
+   "sugar lump"
+  ],
+  "homemade": null
+ },
+ "superfine sugar": {
+  "name": "Superfine sugar",
+  "type": "sweetener",
+  "category": "sweetener",
+  "where": "pantry",
+  "shelf_days": null,
+  "aka": [
+   "caster sugar",
+   "bar sugar",
+   "powdered sugar (bar)"
+  ],
+  "homemade": null
+ },
+ "suze": {
+  "name": "Suze",
+  "type": "liqueur",
+  "category": "aperitivo bitter",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "gentian liqueur",
+   "salers",
+   "aveze",
+   "avèze"
+  ],
+  "homemade": null
+ },
+ "sweet vermouth": {
+  "name": "Sweet vermouth",
+  "type": "fortified-wine",
+  "category": "vermouth",
+  "where": "fridge",
+  "shelf_days": 30,
+  "aka": [
+   "red vermouth",
+   "rosso vermouth",
+   "italian vermouth",
+   "vermouth rosso",
+   "carpano antica",
+   "carpano antica formula",
+   "cocchi vermouth di torino",
+   "cocchi di torino",
+   "martini rosso",
+   "martini & rossi rosso",
+   "cinzano rosso",
+   "dolin rouge",
+   "dolin sweet"
+  ],
+  "homemade": null
+ },
+ "tawny port": {
+  "name": "Tawny port",
+  "type": "fortified-wine",
+  "category": "port",
+  "where": "bar",
+  "shelf_days": 60,
+  "aka": [
+   "port",
+   "porto",
+   "red tawny port",
+   "10 year tawny"
+  ],
+  "homemade": null
+ },
+ "tennessee whiskey": {
+  "name": "Tennessee whiskey",
+  "type": "spirit",
+  "category": "whiskey",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "tennessee whisky",
+   "jack daniel's",
+   "jack daniels",
+   "jd",
+   "george dickel"
+  ],
+  "homemade": null
+ },
+ "tequila blanco": {
+  "name": "Tequila blanco",
+  "type": "spirit",
+  "category": "tequila",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "tequila",
+   "silver tequila",
+   "blanco tequila",
+   "plata tequila",
+   "100% agave tequila",
+   "espolon blanco",
+   "espolon",
+   "espolón",
+   "olmeca altos",
+   "el tesoro blanco",
+   "patron silver",
+   "patrón",
+   "patron",
+   "casamigos blanco",
+   "jose cuervo",
+   "cimarron",
+   "fortaleza blanco"
+  ],
+  "homemade": null
+ },
+ "tequila reposado": {
+  "name": "Tequila reposado",
+  "type": "spirit",
+  "category": "tequila",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "reposado",
+   "reposado tequila",
+   "el tesoro reposado",
+   "espolon reposado",
+   "herradura reposado"
+  ],
+  "homemade": null
+ },
+ "tom and jerry batter": {
+  "name": "Tom and Jerry batter",
+  "type": "other",
+  "category": "batter",
+  "where": "fridge",
+  "shelf_days": 2,
+  "aka": [
+   "tom & jerry batter"
+  ],
+  "homemade": "tom-and-jerry-batter"
+ },
+ "tomato juice": {
+  "name": "Tomato juice",
+  "type": "juice",
+  "category": "juice",
+  "where": "fridge",
+  "shelf_days": 7,
+  "aka": [
+   "sacramento tomato juice",
+   "v8"
+  ],
+  "homemade": null
+ },
+ "tonic water": {
+  "name": "Tonic water",
+  "type": "mixer",
+  "category": "soda",
+  "where": "pantry",
+  "shelf_days": 3,
+  "aka": [
+   "tonic",
+   "fever-tree tonic",
+   "fever tree tonic",
+   "q tonic",
+   "schweppes tonic"
+  ],
+  "homemade": null
+ },
+ "triple sec": {
+  "name": "Triple sec",
+  "type": "liqueur",
+  "category": "orange liqueur",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "orange liqueur",
+   "combier",
+   "dekuyper triple sec",
+   "bols triple sec",
+   "mathilde orange"
+  ],
+  "homemade": null
+ },
+ "vanilla extract": {
+  "name": "Vanilla extract",
+  "type": "other",
+  "category": "extract",
+  "where": "pantry",
+  "shelf_days": null,
+  "aka": [
+   "vanilla",
+   "pure vanilla extract"
+  ],
+  "homemade": null
+ },
+ "vanilla ice cream": {
+  "name": "Vanilla ice cream",
+  "type": "dairy",
+  "category": "dairy",
+  "where": "freezer",
+  "shelf_days": 60,
+  "aka": [
+   "ice cream"
+  ],
+  "homemade": null
+ },
+ "vanilla syrup": {
+  "name": "Vanilla syrup",
+  "type": "syrup",
+  "category": "syrup",
+  "where": "fridge",
+  "shelf_days": 30,
+  "aka": [
+   "vanilla simple syrup",
+   "vanilla sugar"
+  ],
+  "homemade": "vanilla-syrup"
+ },
+ "vanilla vodka": {
+  "name": "Vanilla vodka",
+  "type": "spirit",
+  "category": "vodka",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "absolut vanilia",
+   "stoli vanil",
+   "smirnoff vanilla"
+  ],
+  "homemade": null
+ },
+ "vodka": {
+  "name": "Vodka",
+  "type": "spirit",
+  "category": "vodka",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "smirnoff",
+   "tito's",
+   "titos",
+   "absolut",
+   "grey goose",
+   "ketel one",
+   "belvedere",
+   "stolichnaya",
+   "stoli"
+  ],
+  "homemade": null
+ },
+ "water": {
+  "name": "Water",
+  "type": "other",
+  "category": "water",
+  "where": "pantry",
+  "shelf_days": null,
+  "aka": [
+   "still water",
+   "cold water"
+  ],
+  "homemade": null
+ },
+ "watermelon": {
+  "name": "Watermelon",
+  "type": "fruit",
+  "category": "fruit",
+  "where": "fridge",
+  "shelf_days": 4,
+  "aka": [
+   "seedless watermelon"
+  ],
+  "homemade": null
+ },
+ "white peach puree": {
+  "name": "White peach purée",
+  "type": "juice",
+  "category": "fruit purée",
+  "where": "freezer",
+  "shelf_days": 2,
+  "aka": [
+   "white peach purée",
+   "peach puree",
+   "peach purée",
+   "bellini puree"
+  ],
+  "homemade": "white-peach-puree"
+ },
+ "white rum": {
+  "name": "White rum",
+  "type": "spirit",
+  "category": "rum",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "light rum",
+   "silver rum",
+   "blanco rum",
+   "bacardi",
+   "bacardi superior",
+   "havana club 3",
+   "plantation 3 stars",
+   "flor de cana 4"
+  ],
+  "homemade": null
+ },
+ "whole egg": {
+  "name": "Egg",
+  "type": "egg",
+  "category": "egg",
+  "where": "fridge",
+  "shelf_days": 21,
+  "aka": [
+   "egg",
+   "eggs",
+   "large egg"
+  ],
+  "homemade": null
+ },
+ "whole milk": {
+  "name": "Whole milk",
+  "type": "dairy",
+  "category": "dairy",
+  "where": "fridge",
+  "shelf_days": 7,
+  "aka": [
+   "milk",
+   "half-and-half",
+   "half and half"
+  ],
+  "homemade": null
+ },
+ "worcestershire sauce": {
+  "name": "Worcestershire sauce",
+  "type": "other",
+  "category": "savory",
+  "where": "pantry",
+  "shelf_days": null,
+  "aka": [
+   "worcestershire",
+   "lea & perrins",
+   "lea and perrins"
+  ],
+  "homemade": null
+ },
+ "yellow chartreuse": {
+  "name": "Yellow Chartreuse",
+  "type": "liqueur",
+  "category": "herbal liqueur",
+  "where": "bar",
+  "shelf_days": null,
+  "aka": [
+   "chartreuse jaune",
+   "chartreuse yellow"
+  ],
+  "homemade": null
+ }
+}

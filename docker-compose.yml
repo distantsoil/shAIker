@@ -1,0 +1,11 @@
+services:
+  shaiker:
+    build: ./app
+    container_name: shaiker
+    restart: unless-stopped
+    ports:
+      - "8100:8000"               # open http://localhost:8100
+    environment:
+      - TZ=Etc/UTC                # change to yours, e.g. America/New_York
+    volumes:
+      - ./data:/data              # your bar, party list and the drinks you add live here
