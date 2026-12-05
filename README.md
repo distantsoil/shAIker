@@ -47,8 +47,9 @@ Open **http://localhost:8100** (or your server's address on port 8100). Then sto
 > [!TIP]
 > On a phone, open shAIker in the browser and choose **Add to Home Screen**. It then opens like an app.
 
-> [!NOTE]
-> Please drink responsibly. The library includes zero-proof drinks: filter by **Zero-proof** on the Cocktails page.
+> [!IMPORTANT]
+> **Enjoy alcohol responsibly.** See [Responsibility.org](https://www.responsibility.org/drink-responsibly/) for practical tips. The library includes zero-proof drinks: filter by **Zero-proof** on the Cocktails page.
+> If you feel you may have a problem with drinking, help is available from [Alcoholics Anonymous](https://www.aa.org) or, in the US, the free, confidential SAMHSA National Helpline at 1-800-662-4357 (24/7).
 
 ## A closer look
 

@@ -720,7 +720,9 @@ async function measurePage() {
 }
 
 // ---------- help ----------
-const RESP = 'Please drink responsibly. There are zero-proof drinks in the library too: filter by <strong>Zero-proof</strong> on the Cocktails page.';
+const RESP_URL = 'https://www.responsibility.org/drink-responsibly/';
+const RESP = `Enjoy alcohol responsibly (<a href="${RESP_URL}" target="_blank" rel="noopener">tips from Responsibility.org</a>). There are zero-proof drinks in the library too: filter by <strong>Zero-proof</strong> on the Cocktails page.`;
+const HELP_LINE = `Enjoy alcohol responsibly. If you feel you may have a problem with drinking, help is available: <a href="https://www.aa.org" target="_blank" rel="noopener">Alcoholics Anonymous (aa.org)</a>, or in the US the free, confidential SAMHSA National Helpline at <a href="tel:18006624357">1-800-662-4357</a>, open 24 hours a day.`;
 const HELP = [
   ['start', 'Getting started', `<p>shAIker knows what is in your bar, ranks every drink by what you can make, and builds one shopping list for a party. It works in a loop:</p>
    <ol><li><strong>Bar:</strong> tell shAIker which bottles, juices and syrups you have. Tap the quick-add chips for common bottles.</li>
@@ -938,6 +940,7 @@ async function aboutPage() {
     <a href="#/settings" class="small" style="text-decoration:none">← Settings</a>
     <section class="abouthead">${LOGO(64)}
       <div><h1>${NAME}</h1><p class="muted" style="margin:4px 0 0">Version ${APP.version}</p></div></section>
+    <section class="callout respcall" role="note"><div>${HELP_LINE}</div></section>
     <p class="lead">A home bar that knows what's on your shelf. Cocktails ranked by what you can make, smart substitutes, house syrups and one party shopping list, running on your own server. Your data stays with you.</p>
     <section class="panel stack"><h2>Made by</h2>
       <p style="margin:0">Mark Crowle-Groves. shAIker started as a way to answer "what can I actually make with these bottles?" without buying a new one every time.</p>

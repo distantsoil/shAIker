@@ -530,3 +530,9 @@ input.text,select.text,.sel,textarea.text{border-radius:9px}
 .mkimg{border-radius:12px}
 .hic.big,.lic{border-radius:10px}
 @media (max-width:640px){.rc h2.rct{font-size:16px}.tier{top:10px;font-size:10px;padding:4px 8px 4px 7px}}
+/* responsible-drinking line at the foot of every page */
+.respfoot{max-width:1200px;margin:8px auto 0;padding:18px 20px 28px;text-align:center;font-size:13px;color:var(--mute);border-top:1px solid var(--line2)}
+.respfoot a{color:inherit;white-space:nowrap}
+.respcall{margin-bottom:4px}
+body.making .respfoot{display:none}
+@media (max-width:640px){.respfoot{padding-bottom:96px}}

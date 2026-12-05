@@ -15,4 +15,4 @@ A home bar that knows what's on your shelf: cocktails ranked by what you can mak
 
 The same help is inside the app: tap the **?** at the top.
 
-Please drink responsibly. The library includes zero-proof drinks.
+Enjoy alcohol responsibly ([Responsibility.org](https://www.responsibility.org/drink-responsibly/)). The library includes zero-proof drinks. If you feel you may have a problem with drinking, help is available from [Alcoholics Anonymous](https://www.aa.org) or, in the US, the SAMHSA National Helpline at 1-800-662-4357.
