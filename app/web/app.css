@@ -479,3 +479,54 @@ h1 .ai{color:var(--gold)}
 @media (max-width:640px){.pick .mbtns{flex-wrap:wrap}}
 .ing{flex:1 1 380px;max-width:480px}
 @media (max-width:899px){.ing{max-width:none}}
+
+/* ---- shAIker's own look: ink-teal header, serif display type, squarer cards, warm dotted paper ---- */
+:root{--display:'Fraunces',Georgia,'Times New Roman',serif;--r:14px;--bg:#F1EADC;--line:#DDD3BF;--line2:#EAE2D0;--seg:#E6DDC9;--field:#FCF9F2;--ph:#E7E9DF;--head:#0B2F36;--dots:rgba(20,34,43,.05)}
+:root[data-theme=dark]{--bg:#071316;--card:#0F2026;--line:#203339;--line2:#17282E;--seg:#17282E;--field:#0A1A1F;--ph:#12292F;--tint:#11363D;--head:#0A1C21;--dots:rgba(255,255,255,.028)}
+body{background-image:radial-gradient(var(--dots) 1px,transparent 1.2px);background-size:18px 18px}
+h1{font-weight:600;letter-spacing:-.015em}
+h2{font-weight:600;letter-spacing:-.005em}
+/* header */
+.top{background:var(--head);border-bottom:3px solid var(--gold)}
+.brand{color:#F3F1EA;font-size:24px;font-weight:600;letter-spacing:-.01em}
+.brand .ai{color:#EBA43C}
+.nav{gap:2px}
+.nav a{color:rgba(243,241,234,.82);border-radius:0;padding:10px 13px;margin-bottom:-12px;padding-bottom:22px}
+.nav a:hover{color:#fff}
+.nav a.on{background:none;color:#fff;font-weight:600;box-shadow:inset 0 -4px 0 #EBA43C}
+.top .count{background:#EBA43C;color:#1B1203}
+.top .theme{background:transparent;border-color:rgba(243,241,234,.3);color:#F3F1EA;border-radius:8px}
+.top .theme:hover{background:rgba(243,241,234,.1)}
+.top .theme.on{background:rgba(243,241,234,.16);color:#fff}
+.top :focus-visible{outline-color:#EBA43C}
+/* phone tab bar: an amber marker on top instead of a filled pill */
+@media (max-width:640px){.tabbar a,.tabbar button{border-radius:0}.tabbar .on{background:none;color:var(--pri);box-shadow:inset 0 3px 0 var(--gold)}}
+/* shapes */
+.btn{border-radius:9px}.btn.sm{border-radius:8px}
+.seg{border-radius:10px}.seg button,.dlg .seg label{border-radius:7px}
+input.text,select.text,.sel,textarea.text{border-radius:9px}
+.x,.amt{border-radius:8px}
+.statrow>div,.facts div,.bkopt,.supbtn{border-radius:10px}
+.callout,.headsup,.notes,.pick,.rel a,.empty{border-radius:12px}
+.msg{border-radius:12px}.askbar{border-radius:14px}
+/* drink cards: taller art on its color, an amber rule, a flag for the tier */
+.rc{border-radius:12px;box-shadow:0 1px 0 var(--line)}
+.rc .ph{aspect-ratio:4/3}
+.rc .bd{border-top:2px solid var(--gold)}
+.rc h2.rct{font-family:var(--display);font-size:19px;font-weight:600;letter-spacing:-.005em}
+.tier{left:0;top:14px;border-radius:0 6px 6px 0;padding:5px 12px 5px 10px;letter-spacing:.02em;text-transform:uppercase;font-size:11px}
+.tier.now{background:var(--head);color:#F3F1EA}
+.tier.now::before{content:'';display:inline-block;width:7px;height:7px;border-radius:50%;background:#EBA43C;margin-right:7px;vertical-align:1px}
+.tier.swap{background:#EBA43C;color:#1B1203;border:0}
+.tier.one{background:var(--card);color:var(--ink2);border:1px solid var(--line);border-left:0}
+.tier.inline{border-radius:6px;font-size:12px;border-left-width:1px}
+.tier.one.inline{border-left:1px solid var(--line)}
+:root[data-theme=dark] .tier.now{background:#F3F1EA;color:#0B2F36}
+:root[data-theme=dark] .tier.now::before{background:#D98E1F}
+.heart.onph{border-radius:10px}
+.bar{height:5px;border-radius:2px}
+.tierhead h2{font-size:24px}
+.rtop .img{border-radius:14px}
+.mkimg{border-radius:12px}
+.hic.big,.lic{border-radius:10px}
+@media (max-width:640px){.rc h2.rct{font-size:16px}.tier{top:10px;font-size:10px;padding:4px 8px 4px 7px}}

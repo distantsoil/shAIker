@@ -959,7 +959,7 @@ async function aboutPage() {
     <section class="panel stack"><h2>Credits</h2>
       <p class="small" style="margin:0">The library holds ${plural(k.drinks, 'drink')}, ${plural(k.ingredients, 'ingredient')}, ${plural(k.substitutes, 'substitute')} and ${plural(k.syrups, 'house syrup')}. Specs are checked against published sources and written up in our own words. ${k.photos ? `${plural(k.photos, 'drink has', 'drinks have')} a photo; the rest are drawn.` : 'Every drink is drawn from its glass and color.'}</p>
       <a class="aboutlink bkopt" href="#/credits" style="flex-direction:row"><span><strong>Photo credits</strong><span class="small muted">Who took each photo, and its license</span></span><span aria-hidden="true">→</span></a>
-      <p class="small" style="margin:0">Type set in Bricolage Grotesque and Instrument Sans (SIL Open Font License). Built with Python, Starlette and the Model Context Protocol SDK.</p>
+      <p class="small" style="margin:0">Type set in Fraunces and Instrument Sans (SIL Open Font License). Built with Python, Starlette and the Model Context Protocol SDK.</p>
       <p class="small muted" style="margin:0">Brand names belong to their owners and are used only to say what goes in a drink. shAIker isn't affiliated with or endorsed by any of them.</p></section>
     <section class="callout" role="note"><div>${RESP}</div></section>
     <p class="small muted" style="text-align:center;margin:0">© 2026 M Crowle-Groves</p>
@@ -1005,7 +1005,7 @@ function applyTheme(t) {
   localStorage.setItem('theme', t);
   const d = t === 'dark' || (t === 'auto' && matchMedia('(prefers-color-scheme: dark)').matches);
   document.documentElement.dataset.theme = d ? 'dark' : 'light';
-  document.querySelector('meta[name=theme-color]').content = d ? '#141D23' : '#0E5A64';
+  document.querySelector('meta[name=theme-color]').content = d ? '#0A1C21' : '#0B2F36';
   const b = $('#theme'); b.innerHTML = `<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">${ICON[t]}</svg>`;
   b.setAttribute('aria-label', `Theme: ${LBL[t]}. Change theme`); b.title = `Theme: ${LBL[t]}`;
 }

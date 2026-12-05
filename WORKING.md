@@ -9,6 +9,15 @@ Decisions and lessons from building shAIker, newest last. Short on purpose.
 - New palette: deep teal (`#0E5A64`) with an amber accent (`#D98E1F` light, `#EBA43C` dark) on warm paper. Checked for contrast in both themes.
 - New mark: a tilted cobbler shaker with an amber band, on a teal tile so it reads on light and dark.
 
+## Its own look (second pass)
+
+- Asked to make it clearly a different app from its sibling at a glance, keeping layout, flows and accessibility.
+- Header: ink-teal bar in light mode too, amber rule underneath, nav as text with an amber underline for the current page instead of tinted pills. Phone tab bar marks the current tab with an amber line on top.
+- Display type: Fraunces (serif) for headings, the brand and drink names. Instrument Sans stays for body text.
+- Cards: 4:3 art, 12 px corners, a thin amber rule under the art, and the tier as an uppercase flag on the left edge ("Can make now" is ink with an amber dot).
+- Background: warmer paper with a faint dot grid; deeper teal-black in dark mode. Panels and buttons have smaller radii.
+- All of it is one block at the end of `app/web/app.css`, so it is easy to tune. Icon and name unchanged.
+
 ## Data
 
 - The library (cocktails, ingredients, substitutes, syrups, photos, credits) ships in `app/data-seed/` and is copied to `<data>/library` on first start. A hash of the seed is stored in `library/.seed`; when an update ships a different library it is copied again.
