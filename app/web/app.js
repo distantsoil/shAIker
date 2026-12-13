@@ -354,7 +354,7 @@ async function barPage(sugg) {
   sugg = (sugg || []).filter((x) => !p.items.some((i) => i.item === x.id));
   const have = new Set(p.items.map((i) => i.item));
   const warn = p.items.filter((i) => i.state !== 'ok');
-  const row = (i) => `<li class="prow"><span class="pname"><span>${esc(i.name)}</span><span class="small muted">${esc(cap(i.category && i.category !== i.type ? i.category : i.type))} · in ${plural(i.uses, 'drink')}</span>
+  const row = (i) => `<li class="prow" data-pname="${esc([i.name, i.item, i.category, i.type].join(' ').toLowerCase())}"><span class="pname"><span>${esc(i.name)}</span><span class="small muted">${esc(cap(i.category && i.category !== i.type ? i.category : i.type))} · in ${plural(i.uses, 'drink')}</span>
         ${i.shelf_days ? (i.use_by ? `<span class="soon ${i.state}">${i.state === 'past' ? `past its best since ${esc(dayLabel(i.use_by))}` : i.left === 0 ? 'use today' : `good until ${esc(dayLabel(i.use_by))}`}</span>` : '<span class="soon off">set an opened date</span>') : ''}</span>
       ${i.shelf_days ? `<label class="opened small"><span class="muted">${i.homemade ? 'Opened or made' : 'Opened'}</span><input type="date" class="amt" data-opened="${esc(i.item)}" value="${esc(i.opened || '')}" max="${today()}" aria-label="${esc(i.name)} opened on"></label>` : ''}
       <button type="button" class="x" data-rm="${esc(i.item)}" data-name="${esc(i.name)}" aria-label="Remove ${esc(i.name)}">${X}</button></li>`;
@@ -365,6 +365,7 @@ async function barPage(sugg) {
       ${warn.length ? `<section class="headsup" role="status"><h2>Check these</h2><p>${warn.map((i) => `<strong>${esc(i.name)}</strong> ${i.state === 'past' ? `was best by ${esc(dayLabel(i.use_by))}` : i.left === 0 ? 'should be used today' : `is good until ${esc(dayLabel(i.use_by))}`}`).join('; ')}. Taste before you pour, and remove anything that has turned.</p></section>` : ''}
       ${sugg.length ? `<section class="callout warn" role="alert"><div class="stack" style="gap:10px">${sugg.map((x) => `<div class="row"><span>Not sure about <strong>"${esc(x.typed)}"</strong>. Did you mean <strong>${esc(x.name)}</strong>?</span>
         <button type="button" class="btn sm primary" data-sugyes="${esc(x.id)}">Yes, add ${esc(x.name)}</button><button type="button" class="btn sm" data-sugno="${esc(x.typed)}">No, add it as typed</button></div>`).join('')}</div></section>` : ''}
+      <form id="pff" role="search" class="row" style="margin:0"><label class="vh" for="pf">Search the bar</label><input id="pf" class="text" type="search" enterkeyhint="search" style="flex:1 1 240px;max-width:420px" placeholder="Find something in the bar" autocomplete="off"><span class="small muted" id="pfn" aria-live="polite"></span></form>
       <form class="panel stack" id="addf">
         <label for="add" style="font-weight:600">Add to the bar <span class="small muted" style="font-weight:400">(comma separated is fine)</span></label>
         <div class="row">
@@ -376,7 +377,7 @@ async function barPage(sugg) {
         ${Object.entries(p.quick).filter(([, v]) => v.length).map(([g, v]) => `<div class="row quick"><span class="small muted qlbl">${esc(g)}</span>${v.map((c) => `<button type="button" class="chip add" data-quick="${esc(c.id)}">+ ${esc(c.name)}</button>`).join('')}</div>`).join('')}
       </form>
       <div class="pgrid">${p.places.map((g) => { const its = p.items.filter((i) => i.place === g); return `
-        <section class="panel pl stack" style="padding:18px">
+        <section class="panel pl stack" style="padding:18px" data-pgroup>
           <div class="row" style="justify-content:space-between"><h2 style="font-size:20px">${g}</h2><span class="small muted">${plural(its.length, 'item')}</span></div>
           ${its.length ? `<ul>${its.map(row).join('')}</ul>` : `<p class="small muted" style="margin:0">${esc(PLACE_HINT[g])}.</p>`}
         </section>`; }).join('')}</div>
@@ -397,6 +398,11 @@ async function barPage(sugg) {
     await barPage(sg); if (!sg.length) $('#add').focus(); };
   app.querySelectorAll('[data-sugyes]').forEach((b) => b.onclick = () => add([b.dataset.sugyes], true));
   app.querySelectorAll('[data-sugno]').forEach((b) => b.onclick = () => add([b.dataset.sugno], true));
+  // Bar search: hides what doesn't match (name, type or category, so "rum" finds every rum), keeps each place's heading.
+  const pf = $('#pf'), pfFilter = () => { const ws = pf.value.toLowerCase().split(/\s+/).filter(Boolean); let n = 0;
+    app.querySelectorAll('[data-pgroup]').forEach((sec) => { let k = 0; sec.querySelectorAll('[data-pname]').forEach((li) => { const on = ws.every((w) => li.dataset.pname.includes(w)); li.hidden = !on; k += on; }); sec.hidden = !!ws.length && !k; n += k; });
+    $('#pfn').textContent = ws.length ? (n ? plural(n, 'match', 'matches') : 'Not in the bar') : ''; };
+  pf.oninput = pfFilter; $('#pff').onsubmit = (e) => { e.preventDefault(); pfFilter(); pf.blur(); $('.pgrid')?.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' }); };
   $('#addf').onsubmit = (e) => { e.preventDefault(); add($('#add').value.split(',').map((s) => s.trim()).filter(Boolean)); };
   app.querySelectorAll('[data-quick]').forEach((b) => b.onclick = () => add([b.dataset.quick], true));
   app.querySelectorAll('[data-opened]').forEach((inp) => inp.onchange = async () => { await api('bar', { set_opened: inp.dataset.opened, opened: inp.value }); toast('Date saved'); barPage(); });

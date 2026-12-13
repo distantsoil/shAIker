@@ -536,3 +536,6 @@ input.text,select.text,.sel,textarea.text{border-radius:9px}
 .respcall{margin-bottom:4px}
 body.making .respfoot{display:none}
 @media (max-width:640px){.respfoot{padding-bottom:96px}}
+
+/* Bar search: hidden rows and empty places stay hidden whatever their display rule */
+[data-pgroup][hidden],.prow[hidden]{display:none!important}

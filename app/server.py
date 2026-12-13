@@ -142,6 +142,14 @@ def resolve(name, fuzzy=False):
             return FOLD[hit[0]], 'close'
     return n, 'new'
 
+# Words that name a size, label or freshness rather than a different ingredient: "large limes" are limes, "organic
+# fresh-squeezed orange juice" is orange juice. Words that change the drink (dry, sweet, aged, blanco, dark) are left alone.
+VARIETY_RE = re.compile(r'^(?:(?:organic|fresh(?:ly)?(?:[- ]squeezed)?|squeezed|large|jumbo|extra[- ]large|medium|small|premium|'
+                        r'pure|natural|original|classic|real|100%|not from concentrate|cold[- ]pressed|chilled)\s+)+')
+
+def base_form(name):
+    return VARIETY_RE.sub('', norm(name))
+
 def canon(name):
     """Any spelling of an ingredient -> its canonical id (never guesses at typos)."""
     return resolve(name)[0]
@@ -307,6 +315,10 @@ def bar_update(add=(), remove=(), place=None, opened=None, keeps=None, suggest=N
     with LOCK, db() as c:
         for n in add or []:
             i, how = resolve(n, fuzzy=not exact)
+            if how in ('new', 'close') and base_form(n) != norm(n):  # "large limes" -> lime, before guessing at typos
+                j, how2 = resolve(base_form(n), fuzzy=not exact)
+                if how2 not in ('new', 'close'):
+                    i, how = j, how2
             if not i:
                 continue
             if how == 'close':
@@ -930,7 +942,8 @@ async def a_bar(req):
     for d in D.values():
         for i in {x['id'] for x in d['ingredients']}:
             used[i] = used.get(i, 0) + 1
-    items = [dict(r, uses=used.get(r['item'], 0)) for r in bar()]
+    ids = [{x['id'] for x in d['ingredients']} for d in D.values()]
+    items = [dict(r, uses=sum(1 for s in ids if r['item'] in s or r['item'] + ' juice' in s)) for r in bar()]  # limes count for lime-juice drinks
     have = have_set()
     cs = cards()
     common = lambda types, n: [{'id': k, 'name': iname(k)} for k, _ in sorted(((k, v) for k, v in used.items() if k not in have and k not in ASSUMED
