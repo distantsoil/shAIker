@@ -153,7 +153,9 @@ async function browse() {
     $('#f-count').textContent = rs.length === S.cards.length ? plural(rs.length, 'drink') : `${rs.length} of ${S.cards.length}`;
     const heads = ['You can make these now', 'With a swap from your bar', 'One bottle away', d.bar_count ? 'Everything else' : 'All drinks'];
     const subs = ['Everything is in your bar.', 'You own a good stand-in for what is missing.', 'Buy one thing and these open up.', ''];
-    const groups = [0, 1, 2, 3].map((t) => rs.filter((c) => c.tier === t));
+    // Drinks holding the words as one phrase (a name, tag or ingredient such as "dry vermouth") come first in each group.
+    const ph = q.join(' '), near = (c) => !!ph && [c.name, ...c.aka, ...c.tags, ...c.needs].some((x) => String(x).toLowerCase().includes(ph));
+    const groups = [0, 1, 2, 3].map((t) => rs.filter((c) => c.tier === t).sort((a, b) => near(b) - near(a)));
     $('#results').innerHTML = rs.length ? groups.map((g, t) => g.length ? `<section class="tiersec"><div class="tierhead"><h2>${heads[t]} <span class="muted small">${g.length}</span></h2>${subs[t] ? `<p class="small muted">${subs[t]}</p>` : ''}</div><div class="grid">${g.map(drinkCard).join('')}</div></section>` : '').join('')
       : `<p class="empty">Nothing matches. Try a different search or filter${S.show === 'can' ? ', or add more bottles to the <a href="#/bar">bar</a>' : ''}.</p>`;
   };
