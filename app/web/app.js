@@ -133,8 +133,8 @@ async function browse() {
       <div><h1>What are we drinking?</h1>
       <p class="muted" style="margin:6px 0 0;max-width:62ch">${d.bar_count ? `Ranked by what your bar can make. ${plural(d.bar_count, 'item')} in the <a href="#/bar">bar</a>.` : 'Tell shAIker what bottles you own on the <a href="#/bar">Bar</a> page and it ranks every drink by what you can make.'}</p></div>
       <a class="btn" href="#/add">Add a drink</a>
-      <label class="sr" style="flex:1 1 280px;max-width:420px"><span class="small muted">Search drinks, ingredients, tags</span>
-        <input id="q" class="text" type="search" value="${esc(S.q)}" placeholder="e.g. negroni, mezcal, bitter" autocomplete="off"></label>
+      <form id="qf" role="search" class="sr" style="flex:1 1 280px;max-width:420px;margin:0"><label><span class="small muted">Search drinks, ingredients, tags</span>
+        <input id="q" class="text" type="search" enterkeyhint="search" value="${esc(S.q)}" placeholder="e.g. negroni, mezcal, bitter" autocomplete="off"></label></form>
     </div>
   </section>
   <div class="filters">
@@ -165,6 +165,8 @@ async function browse() {
   onSeg($('#f-show'), (v) => { S.show = v; sessionStorage.setItem('show', v); press($('#f-show'), v); draw(); });
   const q = $('#q');
   q.oninput = () => { clearTimeout(browse.h); browse.h = setTimeout(() => { S.q = q.value; draw(); }, 120); };
+  // The keyboard's Search key runs the search, closes the keyboard and shows the results it was hiding.
+  $('#qf').onsubmit = (e) => { e.preventDefault(); clearTimeout(browse.h); S.q = q.value; draw(); q.blur(); $('.filters')?.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' }); };
 }
 
 // ---------- drink ----------
